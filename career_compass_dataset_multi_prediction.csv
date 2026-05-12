@@ -1,0 +1,701 @@
+Skills,Interests,Personality,Work Style,Communication,Creativity,Favorite Subject,Career Goal,Prediction 1,Prediction 2,Prediction 3
+"Public Speaking, Graphic Design, Cloud Computing",Data Science,Team Player,Remote Friendly,Intermediate,High,Physics,Job Security,Data Scientist,AI Engineer,Data Analyst
+"Statistics, Communication, Cloud Computing",Content Creation,Creative,Remote Friendly,Beginner,Medium,Physics,Innovation,Cloud Engineer,Software Engineer,Web Developer
+"Problem Solving, SQL, Graphic Design",Design,Introvert,Hybrid,Beginner,Medium,Computer Science,Job Security,UI UX Designer,Graphic Designer,Product Designer
+"HTML CSS, Communication, Python",Artificial Intelligence,Extrovert,Hybrid,Intermediate,Medium,Mathematics,Job Security,Data Analyst,AI Engineer,Data Scientist
+"HTML CSS, Cybersecurity, Communication",Research,Innovative,Remote Friendly,Advanced,High,Design,Job Security,Cybersecurity Analyst,Cloud Engineer,Network Engineer
+"UI/UX, Java, Data Analysis",Content Creation,Introvert,Remote Friendly,Intermediate,High,Physics,Freelancing,UI UX Designer,Product Designer,Graphic Designer
+"Problem Solving, Cybersecurity, Statistics",Finance,Logical,Team Work,Beginner,Medium,Computer Science,High Salary,Cloud Engineer,Network Engineer,Cybersecurity Analyst
+"Graphic Design, Communication, Python",Software Development,Leadership,Team Work,Beginner,High,Physics,Job Security,Data Analyst,Data Scientist,AI Engineer
+"Python, Communication, Problem Solving",Artificial Intelligence,Creative,Hybrid,Intermediate,Low,Physics,Leadership,Data Scientist,AI Engineer,Data Analyst
+"Communication, Statistics, Excel",Business,Logical,Hybrid,Beginner,Medium,Computer Science,Job Security,Product Manager,Consultant,Business Analyst
+"Data Analysis, Excel, Digital Marketing",Finance,Leadership,Independent,Advanced,High,Business Studies,Work Life Balance,Digital Marketer,Content Strategist,SEO Specialist
+"Leadership, HTML CSS, Graphic Design",Content Creation,Creative,Remote Friendly,Beginner,Low,Physics,Work Life Balance,UI UX Designer,Product Designer,Graphic Designer
+"Public Speaking, Java, Machine Learning",Finance,Extrovert,Remote Friendly,Intermediate,Medium,Business Studies,Work Life Balance,AI Engineer,Data Scientist,Data Analyst
+"Machine Learning, Statistics, Public Speaking",Finance,Team Player,Independent,Intermediate,High,Design,Job Security,AI Engineer,Data Scientist,Data Analyst
+"Java, Cloud Computing, Statistics",Research,Analytical,Hybrid,Advanced,Low,Mathematics,Work Life Balance,UI UX Designer,Graphic Designer,Product Designer
+"Communication, C++, Data Analysis",Finance,Innovative,Independent,Advanced,High,Mathematics,High Salary,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"Public Speaking, JavaScript, Communication",Healthcare Tech,Introvert,Team Work,Intermediate,Low,Physics,Innovation,Web Developer,Software Engineer,Cloud Engineer
+"HTML CSS, Digital Marketing, Java",Finance,Team Player,Hybrid,Advanced,Low,Mathematics,Leadership,SEO Specialist,Content Strategist,Digital Marketer
+"Problem Solving, Communication, Machine Learning",Data Science,Extrovert,Team Work,Beginner,Medium,Physics,Innovation,Data Analyst,Data Scientist,AI Engineer
+"Python, JavaScript, Excel",Artificial Intelligence,Innovative,Independent,Advanced,High,Business Studies,Job Security,Data Scientist,AI Engineer,Data Analyst
+"HTML CSS, Communication, Cybersecurity",Design,Creative,Hybrid,Intermediate,Low,Mathematics,Leadership,Product Designer,UI UX Designer,Graphic Designer
+"Data Analysis, SQL, C++",Artificial Intelligence,Analytical,Remote Friendly,Intermediate,Medium,Economics,Leadership,Cloud Engineer,Web Developer,Software Engineer
+"Java, Digital Marketing, Excel",Research,Creative,Independent,Beginner,High,Economics,Job Security,SEO Specialist,Content Strategist,Digital Marketer
+"UI/UX, Communication, C++",Business,Extrovert,Team Work,Beginner,Medium,Mathematics,Creativity,UI UX Designer,Product Designer,Graphic Designer
+"C++, Excel, Public Speaking",Content Creation,Leadership,Team Work,Intermediate,Low,Design,Job Security,Cloud Engineer,Cybersecurity Analyst,Network Engineer
+"Problem Solving, Cybersecurity, Business Analysis",Business,Introvert,Independent,Intermediate,Medium,Computer Science,Leadership,Business Analyst,Product Manager,Consultant
+"C++, Data Analysis, Java",Creative Arts,Introvert,Team Work,Advanced,Medium,Economics,High Salary,Digital Marketer,Content Strategist,SEO Specialist
+"UI/UX, Excel, Cybersecurity",Healthcare Tech,Leadership,Independent,Advanced,Medium,Business Studies,Creativity,Product Designer,UI UX Designer,Graphic Designer
+"Business Analysis, JavaScript, SQL",Artificial Intelligence,Extrovert,Team Work,Intermediate,Low,Design,Innovation,Consultant,Product Manager,Business Analyst
+"Business Analysis, Statistics, C++",Design,Leadership,Independent,Advanced,Low,Computer Science,Freelancing,UI UX Designer,Product Designer,Graphic Designer
+"JavaScript, Public Speaking, Machine Learning",Marketing,Extrovert,Hybrid,Intermediate,Medium,Statistics,Research,Data Scientist,AI Engineer,Data Analyst
+"Cloud Computing, Statistics, Excel",Finance,Logical,Independent,Beginner,Medium,Computer Science,Research,Network Engineer,Cloud Engineer,Cybersecurity Analyst
+"SQL, C++, Python",Marketing,Analytical,Team Work,Beginner,Low,Statistics,Creativity,Data Scientist,AI Engineer,Data Analyst
+"HTML CSS, Excel, Cloud Computing",Research,Leadership,Team Work,Advanced,Low,Design,Freelancing,Cloud Engineer,Software Engineer,Web Developer
+"Public Speaking, SQL, Cloud Computing",Networking,Creative,Remote Friendly,Beginner,Low,Mathematics,Job Security,Network Engineer,Cybersecurity Analyst,Cloud Engineer
+"Problem Solving, Cloud Computing, Public Speaking",Artificial Intelligence,Team Player,Remote Friendly,Intermediate,Medium,Statistics,Research,UI UX Designer,Graphic Designer,Product Designer
+"Machine Learning, Leadership, JavaScript",Research,Creative,Team Work,Beginner,Medium,Design,Research,Data Analyst,Data Scientist,AI Engineer
+"Python, Statistics, Cybersecurity",Data Science,Creative,Team Work,Advanced,Medium,Economics,Innovation,Data Scientist,Data Analyst,AI Engineer
+"Statistics, JavaScript, Digital Marketing",Healthcare Tech,Introvert,Independent,Advanced,High,Design,Work Life Balance,SEO Specialist,Content Strategist,Digital Marketer
+"HTML CSS, Statistics, Public Speaking",Creative Arts,Introvert,Hybrid,Intermediate,Low,Design,Creativity,Web Developer,Software Engineer,Cloud Engineer
+"HTML CSS, Cybersecurity, UI/UX",Data Science,Innovative,Independent,Intermediate,High,Mathematics,Research,AI Engineer,Data Analyst,Data Scientist
+"JavaScript, Data Analysis, UI/UX",Research,Creative,Hybrid,Intermediate,High,Economics,Leadership,UI UX Designer,Product Designer,Graphic Designer
+"Public Speaking, Communication, Machine Learning",Content Creation,Logical,Remote Friendly,Beginner,Medium,Design,Leadership,AI Engineer,Data Analyst,Data Scientist
+"Cloud Computing, Problem Solving, C++",Business,Innovative,Independent,Advanced,High,Business Studies,Innovation,Product Manager,Consultant,Business Analyst
+"Cloud Computing, C++, Communication",Healthcare Tech,Innovative,Independent,Beginner,Low,Business Studies,Innovation,Business Analyst,Consultant,Product Manager
+"Digital Marketing, Leadership, Communication",Healthcare Tech,Analytical,Remote Friendly,Advanced,Medium,Business Studies,Work Life Balance,Digital Marketer,SEO Specialist,Content Strategist
+"Python, JavaScript, Cybersecurity",Creative Arts,Introvert,Hybrid,Beginner,Medium,Business Studies,Innovation,Data Analyst,Data Scientist,AI Engineer
+"Leadership, UI/UX, Public Speaking",Finance,Extrovert,Remote Friendly,Intermediate,Low,Computer Science,Creativity,Product Designer,UI UX Designer,Graphic Designer
+"Cybersecurity, Data Analysis, HTML CSS",Marketing,Leadership,Team Work,Intermediate,Low,Statistics,Research,Network Engineer,Cloud Engineer,Cybersecurity Analyst
+"Excel, Cybersecurity, Graphic Design",Creative Arts,Creative,Remote Friendly,Beginner,High,Economics,High Salary,Product Designer,Graphic Designer,UI UX Designer
+"JavaScript, Communication, Graphic Design",Content Creation,Introvert,Hybrid,Beginner,High,Design,Job Security,Product Designer,Graphic Designer,UI UX Designer
+"Public Speaking, Machine Learning, Excel",Creative Arts,Logical,Remote Friendly,Advanced,Low,Statistics,Work Life Balance,AI Engineer,Data Scientist,Data Analyst
+"Statistics, Business Analysis, Problem Solving",Healthcare Tech,Analytical,Team Work,Beginner,High,Physics,Job Security,Product Manager,Business Analyst,Consultant
+"Communication, Leadership, Cloud Computing",Design,Team Player,Remote Friendly,Beginner,Low,Design,Job Security,Graphic Designer,Product Designer,UI UX Designer
+"Problem Solving, Business Analysis, Digital Marketing",Software Development,Introvert,Independent,Advanced,Low,Design,Leadership,Consultant,Product Manager,Business Analyst
+"Leadership, UI/UX, Cybersecurity",Networking,Team Player,Remote Friendly,Beginner,Medium,Economics,Creativity,Graphic Designer,Product Designer,UI UX Designer
+"Graphic Design, Statistics, UI/UX",Creative Arts,Creative,Independent,Beginner,Medium,Business Studies,Job Security,Graphic Designer,Product Designer,UI UX Designer
+"Leadership, Digital Marketing, Python",Research,Logical,Team Work,Intermediate,High,Economics,High Salary,AI Engineer,Data Analyst,Data Scientist
+"Graphic Design, Python, Cloud Computing",Networking,Creative,Hybrid,Beginner,High,Computer Science,Creativity,AI Engineer,Data Scientist,Data Analyst
+"HTML CSS, Digital Marketing, Public Speaking",Software Development,Logical,Team Work,Beginner,Low,Design,High Salary,Digital Marketer,Content Strategist,SEO Specialist
+"Excel, UI/UX, Digital Marketing",Finance,Creative,Independent,Beginner,Medium,Computer Science,Job Security,UI UX Designer,Graphic Designer,Product Designer
+"Data Analysis, Java, Cloud Computing",Data Science,Analytical,Hybrid,Advanced,Medium,Design,Leadership,Data Analyst,AI Engineer,Data Scientist
+"C++, Problem Solving, Leadership",Research,Innovative,Hybrid,Beginner,High,Economics,Freelancing,UI UX Designer,Product Designer,Graphic Designer
+"Leadership, Cloud Computing, C++",Content Creation,Analytical,Remote Friendly,Advanced,Low,Economics,Work Life Balance,Network Engineer,Cloud Engineer,Cybersecurity Analyst
+"Java, JavaScript, Data Analysis",Finance,Logical,Independent,Advanced,Medium,Economics,Job Security,Software Engineer,Web Developer,Cloud Engineer
+"Statistics, Digital Marketing, JavaScript",Content Creation,Logical,Independent,Intermediate,Low,Design,Leadership,Digital Marketer,SEO Specialist,Content Strategist
+"UI/UX, C++, Java",Data Science,Leadership,Independent,Intermediate,Medium,Statistics,Innovation,Data Scientist,Data Analyst,AI Engineer
+"Statistics, Digital Marketing, C++",Design,Analytical,Team Work,Beginner,High,Computer Science,Innovation,UI UX Designer,Product Designer,Graphic Designer
+"Digital Marketing, Graphic Design, Leadership",Design,Extrovert,Independent,Beginner,Medium,Mathematics,Creativity,UI UX Designer,Product Designer,Graphic Designer
+"Machine Learning, Data Analysis, Problem Solving",Creative Arts,Creative,Hybrid,Intermediate,Low,Business Studies,Innovation,AI Engineer,Data Scientist,Data Analyst
+"Python, Graphic Design, C++",Content Creation,Leadership,Hybrid,Advanced,Low,Computer Science,Innovation,Data Scientist,Data Analyst,AI Engineer
+"Cybersecurity, JavaScript, Java",Healthcare Tech,Creative,Hybrid,Advanced,Low,Statistics,Work Life Balance,Network Engineer,Cloud Engineer,Cybersecurity Analyst
+"Statistics, Java, SQL",Healthcare Tech,Logical,Hybrid,Beginner,High,Physics,Innovation,UI UX Designer,Product Designer,Graphic Designer
+"Cybersecurity, Digital Marketing, Statistics",Artificial Intelligence,Leadership,Remote Friendly,Advanced,High,Mathematics,Innovation,Network Engineer,Cybersecurity Analyst,Cloud Engineer
+"Communication, Problem Solving, Graphic Design",Finance,Analytical,Remote Friendly,Beginner,High,Economics,Leadership,UI UX Designer,Product Designer,Graphic Designer
+"HTML CSS, Machine Learning, Leadership",Data Science,Creative,Hybrid,Beginner,Low,Business Studies,Innovation,Data Analyst,AI Engineer,Data Scientist
+"Digital Marketing, Cloud Computing, HTML CSS",Design,Analytical,Independent,Advanced,Low,Business Studies,High Salary,Graphic Designer,Product Designer,UI UX Designer
+"Problem Solving, Machine Learning, Python",Marketing,Introvert,Team Work,Advanced,High,Statistics,Freelancing,Data Analyst,Data Scientist,AI Engineer
+"UI/UX, Java, Python",Content Creation,Logical,Hybrid,Beginner,Low,Statistics,Freelancing,Data Analyst,Data Scientist,AI Engineer
+"Problem Solving, JavaScript, Communication",Design,Extrovert,Team Work,Beginner,Low,Design,Job Security,Graphic Designer,Product Designer,UI UX Designer
+"Data Analysis, C++, Graphic Design",Content Creation,Leadership,Remote Friendly,Beginner,High,Physics,High Salary,Graphic Designer,Product Designer,UI UX Designer
+"Java, Public Speaking, Problem Solving",Networking,Analytical,Hybrid,Intermediate,Low,Design,Research,Network Engineer,Cybersecurity Analyst,Cloud Engineer
+"Java, Machine Learning, Cybersecurity",Software Development,Introvert,Team Work,Intermediate,Medium,Statistics,Research,Data Analyst,Data Scientist,AI Engineer
+"Java, C++, UI/UX",Design,Innovative,Hybrid,Intermediate,High,Mathematics,Leadership,Graphic Designer,Product Designer,UI UX Designer
+"Communication, Machine Learning, Java",Marketing,Analytical,Independent,Advanced,High,Business Studies,Work Life Balance,AI Engineer,Data Scientist,Data Analyst
+"JavaScript, HTML CSS, Data Analysis",Marketing,Creative,Hybrid,Advanced,Medium,Statistics,Innovation,Digital Marketer,SEO Specialist,Content Strategist
+"JavaScript, SQL, Java",Marketing,Leadership,Remote Friendly,Beginner,Low,Physics,Job Security,Content Strategist,Digital Marketer,SEO Specialist
+"HTML CSS, Communication, SQL",Marketing,Creative,Independent,Beginner,Medium,Design,Freelancing,Digital Marketer,Content Strategist,SEO Specialist
+"Cloud Computing, Public Speaking, Business Analysis",Design,Team Player,Team Work,Beginner,High,Statistics,Creativity,Product Designer,UI UX Designer,Graphic Designer
+"Graphic Design, Machine Learning, Data Analysis",Content Creation,Team Player,Remote Friendly,Intermediate,Medium,Design,Freelancing,Data Scientist,AI Engineer,Data Analyst
+"Excel, Communication, Public Speaking",Business,Logical,Hybrid,Intermediate,Medium,Statistics,Work Life Balance,Consultant,Product Manager,Business Analyst
+"SQL, Machine Learning, Statistics",Business,Creative,Team Work,Beginner,Medium,Economics,Work Life Balance,Data Scientist,Data Analyst,AI Engineer
+"HTML CSS, Leadership, Python",Business,Analytical,Independent,Intermediate,High,Design,Freelancing,AI Engineer,Data Scientist,Data Analyst
+"Java, JavaScript, Statistics",Networking,Team Player,Remote Friendly,Advanced,Medium,Computer Science,Job Security,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"Digital Marketing, Business Analysis, Problem Solving",Data Science,Logical,Hybrid,Intermediate,High,Business Studies,Work Life Balance,Data Analyst,AI Engineer,Data Scientist
+"Graphic Design, Excel, UI/UX",Software Development,Analytical,Hybrid,Intermediate,Low,Mathematics,Innovation,Product Designer,Graphic Designer,UI UX Designer
+"Business Analysis, Graphic Design, Machine Learning",Data Science,Creative,Team Work,Beginner,Medium,Physics,Leadership,AI Engineer,Data Scientist,Data Analyst
+"SQL, HTML CSS, Cybersecurity",Networking,Introvert,Team Work,Advanced,Medium,Mathematics,Work Life Balance,Cybersecurity Analyst,Cloud Engineer,Network Engineer
+"Machine Learning, Digital Marketing, Excel",Healthcare Tech,Creative,Remote Friendly,Beginner,High,Statistics,Freelancing,Data Scientist,AI Engineer,Data Analyst
+"Cybersecurity, Problem Solving, Communication",Business,Creative,Independent,Intermediate,Low,Design,Work Life Balance,Business Analyst,Consultant,Product Manager
+"Communication, Graphic Design, C++",Software Development,Logical,Hybrid,Beginner,Medium,Economics,Leadership,Graphic Designer,Product Designer,UI UX Designer
+"Python, HTML CSS, Graphic Design",Research,Extrovert,Remote Friendly,Intermediate,Low,Design,Job Security,AI Engineer,Data Analyst,Data Scientist
+"Data Analysis, Machine Learning, Public Speaking",Marketing,Team Player,Team Work,Beginner,Medium,Design,Job Security,AI Engineer,Data Analyst,Data Scientist
+"Excel, Digital Marketing, UI/UX",Marketing,Introvert,Independent,Intermediate,Low,Computer Science,Freelancing,Graphic Designer,Product Designer,UI UX Designer
+"Statistics, Communication, Data Analysis",Research,Creative,Team Work,Beginner,Low,Design,Job Security,SEO Specialist,Digital Marketer,Content Strategist
+"Public Speaking, Cloud Computing, Cybersecurity",Healthcare Tech,Logical,Team Work,Advanced,Medium,Statistics,Research,Cloud Engineer,Cybersecurity Analyst,Network Engineer
+"Problem Solving, Digital Marketing, Business Analysis",Marketing,Innovative,Remote Friendly,Advanced,High,Economics,Work Life Balance,Business Analyst,Product Manager,Consultant
+"Cloud Computing, Java, JavaScript",Creative Arts,Analytical,Independent,Advanced,Medium,Design,Creativity,Cloud Engineer,Software Engineer,Web Developer
+"Leadership, Public Speaking, Graphic Design",Design,Leadership,Hybrid,Intermediate,Medium,Business Studies,Innovation,Graphic Designer,UI UX Designer,Product Designer
+"Cloud Computing, SQL, Problem Solving",Artificial Intelligence,Creative,Remote Friendly,Beginner,Low,Computer Science,Creativity,Web Developer,Software Engineer,Cloud Engineer
+"UI/UX, Cybersecurity, Excel",Healthcare Tech,Introvert,Hybrid,Advanced,High,Design,Creativity,Product Designer,UI UX Designer,Graphic Designer
+"UI/UX, HTML CSS, Machine Learning",Healthcare Tech,Extrovert,Remote Friendly,Intermediate,Medium,Statistics,Work Life Balance,AI Engineer,Data Analyst,Data Scientist
+"SQL, Digital Marketing, UI/UX",Creative Arts,Analytical,Hybrid,Intermediate,High,Business Studies,Leadership,Product Designer,Graphic Designer,UI UX Designer
+"Cloud Computing, SQL, Leadership",Marketing,Team Player,Team Work,Advanced,Low,Design,Work Life Balance,Content Strategist,Digital Marketer,SEO Specialist
+"Public Speaking, Statistics, Excel",Artificial Intelligence,Leadership,Hybrid,Intermediate,Medium,Economics,Leadership,Network Engineer,Cybersecurity Analyst,Cloud Engineer
+"Python, Data Analysis, Excel",Design,Analytical,Team Work,Beginner,Medium,Design,Freelancing,Data Analyst,Data Scientist,AI Engineer
+"Digital Marketing, Communication, Python",Marketing,Leadership,Remote Friendly,Advanced,High,Computer Science,Work Life Balance,AI Engineer,Data Analyst,Data Scientist
+"Public Speaking, Cybersecurity, Machine Learning",Data Science,Introvert,Team Work,Advanced,Low,Physics,Research,Data Analyst,Data Scientist,AI Engineer
+"C++, SQL, Cybersecurity",Business,Introvert,Team Work,Intermediate,Medium,Mathematics,Leadership,Business Analyst,Product Manager,Consultant
+"Graphic Design, Business Analysis, JavaScript",Design,Creative,Hybrid,Intermediate,Medium,Statistics,Innovation,Product Designer,UI UX Designer,Graphic Designer
+"Statistics, Graphic Design, C++",Marketing,Team Player,Remote Friendly,Intermediate,Low,Statistics,Research,Product Designer,UI UX Designer,Graphic Designer
+"Public Speaking, Communication, C++",Design,Leadership,Team Work,Beginner,Low,Business Studies,Job Security,Graphic Designer,Product Designer,UI UX Designer
+"Statistics, C++, HTML CSS",Creative Arts,Logical,Remote Friendly,Intermediate,Medium,Business Studies,Creativity,Software Engineer,Web Developer,Cloud Engineer
+"Python, Business Analysis, Cybersecurity",Research,Logical,Remote Friendly,Intermediate,Low,Economics,Innovation,Data Scientist,AI Engineer,Data Analyst
+"UI/UX, Cybersecurity, Business Analysis",Marketing,Team Player,Independent,Advanced,High,Mathematics,Innovation,Graphic Designer,UI UX Designer,Product Designer
+"Java, Python, Communication",Data Science,Team Player,Team Work,Intermediate,Low,Statistics,Creativity,Data Analyst,AI Engineer,Data Scientist
+"Data Analysis, JavaScript, Business Analysis",Content Creation,Innovative,Independent,Beginner,Medium,Computer Science,Creativity,Business Analyst,Product Manager,Consultant
+"Statistics, Leadership, JavaScript",Business,Team Player,Remote Friendly,Beginner,Medium,Physics,Creativity,Business Analyst,Product Manager,Consultant
+"C++, Communication, SQL",Data Science,Introvert,Team Work,Intermediate,High,Economics,Creativity,Data Analyst,Data Scientist,AI Engineer
+"UI/UX, Cybersecurity, Python",Software Development,Extrovert,Remote Friendly,Beginner,Medium,Design,Creativity,AI Engineer,Data Analyst,Data Scientist
+"Data Analysis, Business Analysis, Python",Software Development,Leadership,Hybrid,Beginner,High,Mathematics,Innovation,Data Scientist,AI Engineer,Data Analyst
+"Problem Solving, Public Speaking, C++",Finance,Creative,Hybrid,Beginner,Medium,Computer Science,High Salary,Cloud Engineer,Cybersecurity Analyst,Network Engineer
+"Java, Leadership, C++",Research,Logical,Team Work,Beginner,Low,Computer Science,Job Security,Data Analyst,Data Scientist,AI Engineer
+"Data Analysis, UI/UX, SQL",Healthcare Tech,Analytical,Team Work,Advanced,Medium,Computer Science,High Salary,Graphic Designer,Product Designer,UI UX Designer
+"HTML CSS, Excel, Java",Marketing,Introvert,Independent,Advanced,High,Economics,Innovation,Content Strategist,SEO Specialist,Digital Marketer
+"Digital Marketing, Excel, C++",Research,Introvert,Hybrid,Advanced,Medium,Economics,Work Life Balance,Content Strategist,SEO Specialist,Digital Marketer
+"Java, Communication, Problem Solving",Networking,Extrovert,Independent,Intermediate,Medium,Computer Science,Work Life Balance,Network Engineer,Cloud Engineer,Cybersecurity Analyst
+"UI/UX, Cybersecurity, Python",Business,Extrovert,Remote Friendly,Advanced,Medium,Design,Research,Data Analyst,AI Engineer,Data Scientist
+"SQL, Graphic Design, C++",Business,Innovative,Remote Friendly,Advanced,High,Economics,Work Life Balance,Graphic Designer,UI UX Designer,Product Designer
+"Digital Marketing, Machine Learning, Graphic Design",Artificial Intelligence,Creative,Remote Friendly,Beginner,Medium,Mathematics,Leadership,Data Scientist,AI Engineer,Data Analyst
+"SQL, Python, Leadership",Content Creation,Innovative,Team Work,Advanced,Medium,Physics,Job Security,Data Scientist,Data Analyst,AI Engineer
+"SQL, Cybersecurity, Excel",Finance,Team Player,Team Work,Advanced,Low,Mathematics,Leadership,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"Java, Excel, Public Speaking",Design,Extrovert,Independent,Intermediate,High,Computer Science,Job Security,Graphic Designer,UI UX Designer,Product Designer
+"SQL, Public Speaking, Business Analysis",Business,Leadership,Independent,Beginner,High,Statistics,Creativity,Business Analyst,Product Manager,Consultant
+"SQL, Digital Marketing, Public Speaking",Healthcare Tech,Leadership,Independent,Intermediate,Medium,Business Studies,Research,Content Strategist,Digital Marketer,SEO Specialist
+"Java, Excel, Graphic Design",Content Creation,Innovative,Independent,Advanced,Low,Business Studies,Work Life Balance,UI UX Designer,Graphic Designer,Product Designer
+"C++, Leadership, SQL",Software Development,Analytical,Hybrid,Intermediate,Low,Design,Freelancing,Business Analyst,Consultant,Product Manager
+"Machine Learning, Java, JavaScript",Design,Introvert,Hybrid,Beginner,Low,Design,Job Security,Data Analyst,Data Scientist,AI Engineer
+"UI/UX, Java, Graphic Design",Finance,Innovative,Team Work,Beginner,Low,Mathematics,Freelancing,Graphic Designer,UI UX Designer,Product Designer
+"Java, Data Analysis, C++",Finance,Team Player,Independent,Intermediate,High,Physics,High Salary,AI Engineer,Data Scientist,Data Analyst
+"UI/UX, JavaScript, HTML CSS",Marketing,Introvert,Remote Friendly,Intermediate,Medium,Business Studies,Creativity,UI UX Designer,Graphic Designer,Product Designer
+"Python, Graphic Design, Problem Solving",Artificial Intelligence,Extrovert,Independent,Advanced,Low,Economics,Creativity,Data Scientist,AI Engineer,Data Analyst
+"Problem Solving, Cloud Computing, Graphic Design",Finance,Logical,Hybrid,Advanced,Low,Statistics,Research,Graphic Designer,UI UX Designer,Product Designer
+"HTML CSS, Graphic Design, Public Speaking",Design,Innovative,Hybrid,Beginner,High,Design,High Salary,UI UX Designer,Graphic Designer,Product Designer
+"Leadership, SQL, Public Speaking",Marketing,Analytical,Team Work,Advanced,Low,Statistics,Leadership,Content Strategist,SEO Specialist,Digital Marketer
+"Cybersecurity, Business Analysis, Public Speaking",Research,Introvert,Remote Friendly,Beginner,High,Statistics,Job Security,Business Analyst,Consultant,Product Manager
+"Digital Marketing, Java, Excel",Software Development,Creative,Hybrid,Intermediate,Low,Physics,Leadership,Content Strategist,Digital Marketer,SEO Specialist
+"Statistics, Communication, Digital Marketing",Marketing,Introvert,Hybrid,Intermediate,Low,Mathematics,High Salary,Digital Marketer,SEO Specialist,Content Strategist
+"Data Analysis, Java, Digital Marketing",Design,Introvert,Remote Friendly,Intermediate,Low,Computer Science,Work Life Balance,UI UX Designer,Product Designer,Graphic Designer
+"Machine Learning, Data Analysis, Digital Marketing",Content Creation,Logical,Remote Friendly,Advanced,Medium,Computer Science,Research,AI Engineer,Data Analyst,Data Scientist
+"Digital Marketing, Communication, Machine Learning",Marketing,Leadership,Remote Friendly,Advanced,High,Economics,Research,Data Scientist,Data Analyst,AI Engineer
+"SQL, Cloud Computing, Communication",Business,Logical,Remote Friendly,Advanced,Medium,Design,Research,Product Manager,Consultant,Business Analyst
+"Statistics, Communication, HTML CSS",Content Creation,Analytical,Team Work,Advanced,High,Statistics,High Salary,Software Engineer,Cloud Engineer,Web Developer
+"C++, SQL, Data Analysis",Research,Leadership,Independent,Intermediate,High,Computer Science,Freelancing,Cybersecurity Analyst,Cloud Engineer,Network Engineer
+"Problem Solving, Leadership, HTML CSS",Marketing,Innovative,Independent,Intermediate,High,Mathematics,Research,Content Strategist,SEO Specialist,Digital Marketer
+"Business Analysis, Public Speaking, Digital Marketing",Software Development,Creative,Remote Friendly,Advanced,High,Business Studies,Creativity,Product Manager,Business Analyst,Consultant
+"Data Analysis, SQL, Problem Solving",Healthcare Tech,Innovative,Team Work,Advanced,Medium,Economics,Work Life Balance,Software Engineer,Web Developer,Cloud Engineer
+"Business Analysis, Machine Learning, Java",Networking,Innovative,Team Work,Beginner,High,Business Studies,Freelancing,Data Analyst,AI Engineer,Data Scientist
+"Graphic Design, Cloud Computing, JavaScript",Business,Analytical,Team Work,Advanced,Medium,Physics,Job Security,Product Designer,UI UX Designer,Graphic Designer
+"SQL, Business Analysis, Data Analysis",Content Creation,Analytical,Independent,Beginner,Medium,Physics,Creativity,Business Analyst,Product Manager,Consultant
+"Communication, Statistics, JavaScript",Networking,Leadership,Team Work,Beginner,Medium,Mathematics,Leadership,Cloud Engineer,Cybersecurity Analyst,Network Engineer
+"Excel, UI/UX, Graphic Design",Research,Innovative,Hybrid,Intermediate,Medium,Mathematics,Creativity,UI UX Designer,Graphic Designer,Product Designer
+"Communication, Cloud Computing, Problem Solving",Business,Logical,Hybrid,Beginner,Medium,Physics,High Salary,Consultant,Product Manager,Business Analyst
+"Problem Solving, Python, HTML CSS",Networking,Creative,Hybrid,Advanced,High,Design,Freelancing,Data Scientist,AI Engineer,Data Analyst
+"Business Analysis, C++, UI/UX",Healthcare Tech,Analytical,Team Work,Advanced,Low,Mathematics,Creativity,Product Designer,UI UX Designer,Graphic Designer
+"UI/UX, SQL, Cloud Computing",Design,Extrovert,Remote Friendly,Beginner,High,Mathematics,Freelancing,Product Designer,Graphic Designer,UI UX Designer
+"Public Speaking, Digital Marketing, HTML CSS",Networking,Leadership,Hybrid,Beginner,High,Computer Science,Leadership,Network Engineer,Cybersecurity Analyst,Cloud Engineer
+"HTML CSS, C++, Public Speaking",Finance,Team Player,Hybrid,Intermediate,Medium,Business Studies,High Salary,Web Developer,Software Engineer,Cloud Engineer
+"Graphic Design, C++, UI/UX",Software Development,Team Player,Independent,Intermediate,Low,Statistics,Freelancing,UI UX Designer,Graphic Designer,Product Designer
+"UI/UX, Data Analysis, Communication",Design,Introvert,Team Work,Intermediate,Low,Business Studies,Creativity,Product Designer,Graphic Designer,UI UX Designer
+"Java, Leadership, Digital Marketing",Creative Arts,Team Player,Team Work,Beginner,Low,Statistics,Freelancing,Digital Marketer,SEO Specialist,Content Strategist
+"JavaScript, Cloud Computing, SQL",Networking,Creative,Team Work,Advanced,Low,Physics,Freelancing,Cybersecurity Analyst,Cloud Engineer,Network Engineer
+"Cloud Computing, JavaScript, Problem Solving",Creative Arts,Creative,Team Work,Advanced,High,Business Studies,Research,Web Developer,Software Engineer,Cloud Engineer
+"Problem Solving, Public Speaking, Data Analysis",Design,Analytical,Hybrid,Beginner,Low,Computer Science,Leadership,Graphic Designer,UI UX Designer,Product Designer
+"Excel, Problem Solving, Graphic Design",Business,Team Player,Team Work,Intermediate,High,Mathematics,High Salary,Product Designer,Graphic Designer,UI UX Designer
+"UI/UX, SQL, Business Analysis",Artificial Intelligence,Extrovert,Team Work,Beginner,Low,Economics,Innovation,UI UX Designer,Graphic Designer,Product Designer
+"Python, UI/UX, C++",Healthcare Tech,Logical,Team Work,Beginner,Low,Design,Leadership,Data Analyst,AI Engineer,Data Scientist
+"JavaScript, UI/UX, Business Analysis",Business,Introvert,Independent,Intermediate,Low,Mathematics,Freelancing,UI UX Designer,Graphic Designer,Product Designer
+"Statistics, Machine Learning, Python",Marketing,Analytical,Remote Friendly,Advanced,Low,Physics,Creativity,AI Engineer,Data Scientist,Data Analyst
+"Communication, Data Analysis, Excel",Healthcare Tech,Team Player,Hybrid,Beginner,Low,Design,High Salary,Software Engineer,Web Developer,Cloud Engineer
+"SQL, HTML CSS, Business Analysis",Artificial Intelligence,Leadership,Team Work,Intermediate,High,Statistics,Leadership,Business Analyst,Product Manager,Consultant
+"Digital Marketing, Leadership, Communication",Business,Leadership,Remote Friendly,Intermediate,High,Business Studies,Work Life Balance,Product Manager,Business Analyst,Consultant
+"Public Speaking, Excel, Leadership",Artificial Intelligence,Logical,Independent,Intermediate,High,Economics,Research,Cloud Engineer,Web Developer,Software Engineer
+"Java, Graphic Design, Problem Solving",Design,Leadership,Team Work,Beginner,Low,Physics,Research,Product Designer,UI UX Designer,Graphic Designer
+"Problem Solving, Machine Learning, C++",Business,Introvert,Remote Friendly,Intermediate,High,Mathematics,Leadership,Data Scientist,Data Analyst,AI Engineer
+"JavaScript, Statistics, Data Analysis",Data Science,Analytical,Remote Friendly,Intermediate,Low,Business Studies,Innovation,Data Analyst,Data Scientist,AI Engineer
+"Cloud Computing, Leadership, Public Speaking",Software Development,Leadership,Team Work,Advanced,Medium,Computer Science,Job Security,Cloud Engineer,Software Engineer,Web Developer
+"HTML CSS, Graphic Design, Data Analysis",Business,Innovative,Hybrid,Advanced,Medium,Business Studies,Creativity,Product Designer,UI UX Designer,Graphic Designer
+"UI/UX, Statistics, Java",Marketing,Team Player,Independent,Advanced,Low,Economics,High Salary,Product Designer,UI UX Designer,Graphic Designer
+"Graphic Design, Leadership, Excel",Data Science,Innovative,Independent,Beginner,High,Computer Science,Research,Data Analyst,AI Engineer,Data Scientist
+"Leadership, Machine Learning, UI/UX",Creative Arts,Analytical,Team Work,Intermediate,High,Physics,Research,AI Engineer,Data Scientist,Data Analyst
+"Statistics, JavaScript, Cloud Computing",Artificial Intelligence,Creative,Remote Friendly,Advanced,Low,Physics,Leadership,Cloud Engineer,Software Engineer,Web Developer
+"Python, Statistics, Machine Learning",Creative Arts,Creative,Independent,Beginner,High,Design,Job Security,AI Engineer,Data Scientist,Data Analyst
+"Leadership, Data Analysis, Cloud Computing",Finance,Introvert,Team Work,Beginner,High,Mathematics,Creativity,Digital Marketer,Content Strategist,SEO Specialist
+"JavaScript, Statistics, Machine Learning",Creative Arts,Team Player,Independent,Intermediate,High,Economics,Freelancing,Data Scientist,AI Engineer,Data Analyst
+"UI/UX, Excel, Data Analysis",Business,Creative,Team Work,Intermediate,Medium,Physics,Research,UI UX Designer,Product Designer,Graphic Designer
+"Cybersecurity, Cloud Computing, C++",Networking,Analytical,Remote Friendly,Beginner,Low,Mathematics,High Salary,Network Engineer,Cybersecurity Analyst,Cloud Engineer
+"UI/UX, Problem Solving, HTML CSS",Design,Introvert,Hybrid,Intermediate,High,Business Studies,Freelancing,Graphic Designer,UI UX Designer,Product Designer
+"Cloud Computing, Leadership, Machine Learning",Content Creation,Analytical,Independent,Intermediate,Low,Economics,High Salary,Data Analyst,Data Scientist,AI Engineer
+"Excel, Data Analysis, HTML CSS",Software Development,Introvert,Team Work,Beginner,High,Computer Science,Freelancing,Cloud Engineer,Web Developer,Software Engineer
+"Data Analysis, Statistics, SQL",Content Creation,Introvert,Team Work,Beginner,Low,Physics,Leadership,Data Scientist,AI Engineer,Data Analyst
+"UI/UX, JavaScript, Problem Solving",Design,Introvert,Remote Friendly,Beginner,Low,Physics,Work Life Balance,Product Designer,Graphic Designer,UI UX Designer
+"Data Analysis, UI/UX, HTML CSS",Creative Arts,Extrovert,Remote Friendly,Intermediate,Medium,Business Studies,Leadership,Product Designer,UI UX Designer,Graphic Designer
+"Data Analysis, Business Analysis, Excel",Marketing,Leadership,Remote Friendly,Advanced,Medium,Physics,High Salary,Consultant,Product Manager,Business Analyst
+"Data Analysis, Public Speaking, Graphic Design",Creative Arts,Introvert,Team Work,Advanced,Medium,Physics,Innovation,Graphic Designer,Product Designer,UI UX Designer
+"Python, UI/UX, Statistics",Business,Logical,Team Work,Beginner,Low,Mathematics,Innovation,Data Scientist,Data Analyst,AI Engineer
+"Communication, Graphic Design, Leadership",Design,Analytical,Remote Friendly,Advanced,High,Mathematics,Leadership,Graphic Designer,UI UX Designer,Product Designer
+"Public Speaking, Statistics, C++",Business,Introvert,Hybrid,Beginner,High,Physics,High Salary,Consultant,Product Manager,Business Analyst
+"Excel, SQL, Cloud Computing",Software Development,Analytical,Remote Friendly,Beginner,High,Statistics,Freelancing,Cloud Engineer,Cybersecurity Analyst,Network Engineer
+"Leadership, Problem Solving, Communication",Finance,Team Player,Hybrid,Advanced,High,Computer Science,Creativity,AI Engineer,Data Analyst,Data Scientist
+"Excel, HTML CSS, Leadership",Creative Arts,Team Player,Remote Friendly,Advanced,Medium,Statistics,Innovation,Web Developer,Software Engineer,Cloud Engineer
+"Python, Graphic Design, Communication",Artificial Intelligence,Analytical,Independent,Intermediate,Low,Computer Science,Creativity,Data Analyst,Data Scientist,AI Engineer
+"SQL, Excel, JavaScript",Data Science,Analytical,Hybrid,Intermediate,High,Mathematics,Work Life Balance,Data Analyst,AI Engineer,Data Scientist
+"Digital Marketing, Problem Solving, Java",Finance,Extrovert,Remote Friendly,Intermediate,Low,Business Studies,Innovation,Content Strategist,Digital Marketer,SEO Specialist
+"Communication, Cloud Computing, Statistics",Content Creation,Leadership,Hybrid,Advanced,Medium,Business Studies,Research,SEO Specialist,Digital Marketer,Content Strategist
+"UI/UX, Statistics, HTML CSS",Finance,Logical,Independent,Advanced,High,Design,Research,UI UX Designer,Product Designer,Graphic Designer
+"Digital Marketing, Java, Python",Research,Introvert,Hybrid,Intermediate,Low,Mathematics,Work Life Balance,AI Engineer,Data Analyst,Data Scientist
+"Data Analysis, Business Analysis, Excel",Content Creation,Leadership,Independent,Beginner,High,Statistics,Innovation,Business Analyst,Product Manager,Consultant
+"Cybersecurity, Communication, HTML CSS",Business,Extrovert,Hybrid,Beginner,High,Statistics,High Salary,Product Manager,Business Analyst,Consultant
+"HTML CSS, Excel, Data Analysis",Healthcare Tech,Team Player,Hybrid,Intermediate,Medium,Mathematics,Job Security,Cloud Engineer,Software Engineer,Web Developer
+"Python, Communication, Graphic Design",Networking,Creative,Hybrid,Advanced,High,Design,Freelancing,AI Engineer,Data Scientist,Data Analyst
+"UI/UX, Public Speaking, Statistics",Data Science,Introvert,Hybrid,Advanced,Medium,Physics,Leadership,Data Analyst,Data Scientist,AI Engineer
+"Public Speaking, Problem Solving, Business Analysis",Networking,Introvert,Team Work,Intermediate,Low,Design,Research,Consultant,Product Manager,Business Analyst
+"Excel, UI/UX, Java",Marketing,Logical,Independent,Beginner,High,Economics,Freelancing,UI UX Designer,Graphic Designer,Product Designer
+"C++, Digital Marketing, Machine Learning",Finance,Extrovert,Independent,Beginner,Medium,Physics,Job Security,Data Analyst,Data Scientist,AI Engineer
+"Machine Learning, Problem Solving, Cloud Computing",Content Creation,Team Player,Independent,Advanced,Low,Business Studies,Leadership,Data Scientist,AI Engineer,Data Analyst
+"Business Analysis, JavaScript, C++",Design,Extrovert,Team Work,Intermediate,High,Business Studies,Freelancing,UI UX Designer,Product Designer,Graphic Designer
+"Machine Learning, JavaScript, Communication",Data Science,Innovative,Remote Friendly,Beginner,Medium,Physics,Freelancing,AI Engineer,Data Scientist,Data Analyst
+"Communication, JavaScript, Excel",Artificial Intelligence,Leadership,Hybrid,Advanced,Low,Physics,High Salary,Software Engineer,Cloud Engineer,Web Developer
+"Business Analysis, Java, Problem Solving",Healthcare Tech,Creative,Independent,Advanced,High,Physics,Leadership,Consultant,Product Manager,Business Analyst
+"SQL, HTML CSS, Public Speaking",Healthcare Tech,Innovative,Remote Friendly,Intermediate,High,Mathematics,Work Life Balance,Software Engineer,Web Developer,Cloud Engineer
+"Java, Python, Data Analysis",Software Development,Introvert,Remote Friendly,Intermediate,High,Business Studies,Research,Data Scientist,AI Engineer,Data Analyst
+"Digital Marketing, C++, Graphic Design",Healthcare Tech,Extrovert,Hybrid,Intermediate,High,Design,Leadership,Graphic Designer,UI UX Designer,Product Designer
+"SQL, Statistics, Digital Marketing",Data Science,Team Player,Remote Friendly,Advanced,Medium,Design,Innovation,Data Scientist,AI Engineer,Data Analyst
+"Public Speaking, Communication, Leadership",Creative Arts,Analytical,Hybrid,Intermediate,Low,Physics,Research,Consultant,Business Analyst,Product Manager
+"Leadership, Data Analysis, Java",Marketing,Logical,Team Work,Beginner,Low,Design,Creativity,SEO Specialist,Digital Marketer,Content Strategist
+"Python, Cloud Computing, UI/UX",Data Science,Team Player,Hybrid,Intermediate,Low,Computer Science,Freelancing,Data Analyst,AI Engineer,Data Scientist
+"C++, Python, Statistics",Finance,Team Player,Hybrid,Intermediate,High,Business Studies,Leadership,AI Engineer,Data Analyst,Data Scientist
+"Leadership, Digital Marketing, Public Speaking",Research,Team Player,Independent,Intermediate,Low,Computer Science,Leadership,Content Strategist,Digital Marketer,SEO Specialist
+"Public Speaking, Business Analysis, Leadership",Software Development,Team Player,Independent,Intermediate,Low,Physics,Freelancing,Business Analyst,Product Manager,Consultant
+"Graphic Design, JavaScript, Machine Learning",Research,Introvert,Team Work,Beginner,High,Economics,Leadership,Data Analyst,Data Scientist,AI Engineer
+"Graphic Design, JavaScript, Java",Research,Creative,Independent,Intermediate,High,Physics,Leadership,Graphic Designer,Product Designer,UI UX Designer
+"Communication, SQL, Digital Marketing",Data Science,Logical,Team Work,Intermediate,Low,Business Studies,Leadership,Data Scientist,AI Engineer,Data Analyst
+"Data Analysis, Excel, Statistics",Content Creation,Logical,Hybrid,Beginner,High,Statistics,Work Life Balance,Product Designer,UI UX Designer,Graphic Designer
+"Statistics, Digital Marketing, Excel",Research,Creative,Hybrid,Beginner,Low,Mathematics,Work Life Balance,Digital Marketer,SEO Specialist,Content Strategist
+"Problem Solving, Machine Learning, Java",Content Creation,Creative,Remote Friendly,Intermediate,High,Business Studies,Freelancing,Data Analyst,Data Scientist,AI Engineer
+"HTML CSS, Public Speaking, UI/UX",Finance,Team Player,Independent,Advanced,Low,Business Studies,Research,Product Designer,Graphic Designer,UI UX Designer
+"Digital Marketing, Python, C++",Networking,Leadership,Hybrid,Intermediate,Low,Business Studies,High Salary,AI Engineer,Data Analyst,Data Scientist
+"Cloud Computing, Cybersecurity, JavaScript",Business,Team Player,Independent,Intermediate,Medium,Mathematics,Freelancing,Consultant,Business Analyst,Product Manager
+"Public Speaking, JavaScript, Data Analysis",Business,Team Player,Independent,Advanced,Medium,Economics,High Salary,Business Analyst,Product Manager,Consultant
+"Communication, Machine Learning, Python",Software Development,Extrovert,Remote Friendly,Advanced,Low,Physics,Innovation,Data Analyst,Data Scientist,AI Engineer
+"Java, Excel, Cloud Computing",Artificial Intelligence,Logical,Independent,Advanced,High,Mathematics,Freelancing,Data Analyst,Data Scientist,AI Engineer
+"Java, C++, Business Analysis",Content Creation,Innovative,Team Work,Beginner,High,Design,Research,Business Analyst,Product Manager,Consultant
+"Graphic Design, Python, Public Speaking",Data Science,Creative,Hybrid,Intermediate,High,Physics,Research,Data Scientist,Data Analyst,AI Engineer
+"Leadership, Cloud Computing, Problem Solving",Artificial Intelligence,Leadership,Team Work,Intermediate,Low,Physics,Leadership,Software Engineer,Web Developer,Cloud Engineer
+"Python, Statistics, Excel",Marketing,Team Player,Hybrid,Beginner,High,Business Studies,Research,AI Engineer,Data Scientist,Data Analyst
+"HTML CSS, UI/UX, Python",Artificial Intelligence,Team Player,Independent,Advanced,High,Physics,Freelancing,AI Engineer,Data Scientist,Data Analyst
+"Problem Solving, C++, Communication",Artificial Intelligence,Innovative,Hybrid,Beginner,Low,Economics,Research,Data Analyst,Data Scientist,AI Engineer
+"Digital Marketing, Statistics, Excel",Data Science,Leadership,Hybrid,Beginner,Low,Mathematics,Creativity,AI Engineer,Data Analyst,Data Scientist
+"SQL, Data Analysis, Java",Healthcare Tech,Analytical,Hybrid,Beginner,Low,Physics,Leadership,Product Manager,Business Analyst,Consultant
+"Python, Digital Marketing, Data Analysis",Marketing,Logical,Independent,Intermediate,Medium,Business Studies,Leadership,Data Analyst,AI Engineer,Data Scientist
+"Java, UI/UX, Statistics",Research,Introvert,Independent,Beginner,Low,Physics,Work Life Balance,Product Designer,Graphic Designer,UI UX Designer
+"Statistics, C++, Excel",Finance,Logical,Independent,Intermediate,Medium,Economics,Freelancing,Cloud Engineer,Network Engineer,Cybersecurity Analyst
+"Business Analysis, Cybersecurity, C++",Content Creation,Innovative,Remote Friendly,Advanced,High,Statistics,Work Life Balance,Consultant,Business Analyst,Product Manager
+"Problem Solving, Excel, Communication",Data Science,Creative,Team Work,Advanced,High,Business Studies,Creativity,Data Analyst,AI Engineer,Data Scientist
+"Data Analysis, UI/UX, Cloud Computing",Content Creation,Logical,Independent,Intermediate,Medium,Design,Work Life Balance,Product Designer,UI UX Designer,Graphic Designer
+"Java, Statistics, HTML CSS",Research,Logical,Team Work,Intermediate,High,Economics,Research,Software Engineer,Cloud Engineer,Web Developer
+"Cloud Computing, Graphic Design, Cybersecurity",Data Science,Extrovert,Hybrid,Beginner,Low,Design,Creativity,Data Scientist,AI Engineer,Data Analyst
+"Cybersecurity, JavaScript, UI/UX",Creative Arts,Team Player,Remote Friendly,Beginner,Medium,Physics,Innovation,UI UX Designer,Graphic Designer,Product Designer
+"Problem Solving, Cloud Computing, Communication",Data Science,Innovative,Remote Friendly,Intermediate,Low,Statistics,Job Security,Data Scientist,AI Engineer,Data Analyst
+"Data Analysis, Graphic Design, SQL",Content Creation,Team Player,Remote Friendly,Intermediate,High,Computer Science,Job Security,UI UX Designer,Graphic Designer,Product Designer
+"Business Analysis, Graphic Design, Excel",Research,Leadership,Hybrid,Intermediate,High,Economics,Leadership,Product Designer,Graphic Designer,UI UX Designer
+"Graphic Design, Digital Marketing, Public Speaking",Healthcare Tech,Extrovert,Team Work,Beginner,Low,Design,Job Security,Product Designer,Graphic Designer,UI UX Designer
+"Python, Business Analysis, Java",Networking,Creative,Independent,Advanced,Low,Physics,Innovation,AI Engineer,Data Scientist,Data Analyst
+"Cybersecurity, Statistics, Graphic Design",Marketing,Leadership,Hybrid,Beginner,Medium,Business Studies,Freelancing,Product Designer,UI UX Designer,Graphic Designer
+"Excel, Leadership, Communication",Business,Introvert,Hybrid,Advanced,Medium,Business Studies,Research,Product Manager,Consultant,Business Analyst
+"JavaScript, Machine Learning, Cybersecurity",Networking,Analytical,Team Work,Intermediate,Low,Computer Science,Creativity,AI Engineer,Data Analyst,Data Scientist
+"HTML CSS, Java, Leadership",Data Science,Leadership,Team Work,Advanced,Medium,Design,Creativity,Data Analyst,AI Engineer,Data Scientist
+"Graphic Design, HTML CSS, Excel",Design,Innovative,Independent,Advanced,High,Economics,Work Life Balance,UI UX Designer,Product Designer,Graphic Designer
+"JavaScript, Machine Learning, Business Analysis",Networking,Innovative,Team Work,Intermediate,Low,Economics,Freelancing,AI Engineer,Data Scientist,Data Analyst
+"Java, Cybersecurity, Leadership",Marketing,Logical,Independent,Intermediate,High,Computer Science,Research,Cybersecurity Analyst,Cloud Engineer,Network Engineer
+"Cloud Computing, Leadership, Digital Marketing",Business,Creative,Hybrid,Advanced,High,Design,High Salary,Consultant,Business Analyst,Product Manager
+"Machine Learning, Python, Cloud Computing",Data Science,Extrovert,Team Work,Intermediate,High,Physics,Work Life Balance,Data Scientist,AI Engineer,Data Analyst
+"Digital Marketing, Business Analysis, Cybersecurity",Content Creation,Team Player,Team Work,Beginner,Medium,Statistics,Leadership,Product Manager,Consultant,Business Analyst
+"Python, Digital Marketing, JavaScript",Design,Logical,Independent,Beginner,High,Statistics,High Salary,AI Engineer,Data Scientist,Data Analyst
+"Cloud Computing, Statistics, Graphic Design",Networking,Innovative,Hybrid,Advanced,High,Mathematics,Research,UI UX Designer,Product Designer,Graphic Designer
+"Machine Learning, Digital Marketing, Data Analysis",Content Creation,Team Player,Team Work,Advanced,Medium,Physics,Job Security,AI Engineer,Data Scientist,Data Analyst
+"Cybersecurity, Machine Learning, Excel",Healthcare Tech,Introvert,Independent,Beginner,High,Economics,Creativity,AI Engineer,Data Analyst,Data Scientist
+"Problem Solving, Java, Cybersecurity",Research,Team Player,Team Work,Intermediate,Medium,Design,Innovation,Cloud Engineer,Cybersecurity Analyst,Network Engineer
+"UI/UX, Communication, SQL",Networking,Analytical,Independent,Intermediate,Medium,Mathematics,Job Security,Graphic Designer,UI UX Designer,Product Designer
+"Leadership, Excel, JavaScript",Healthcare Tech,Creative,Hybrid,Beginner,Medium,Design,High Salary,Cloud Engineer,Web Developer,Software Engineer
+"Machine Learning, Graphic Design, SQL",Artificial Intelligence,Creative,Hybrid,Advanced,Medium,Physics,Job Security,Data Analyst,AI Engineer,Data Scientist
+"Business Analysis, Communication, Leadership",Research,Extrovert,Team Work,Intermediate,Medium,Computer Science,Leadership,Consultant,Business Analyst,Product Manager
+"Statistics, Python, Machine Learning",Data Science,Creative,Independent,Advanced,Low,Computer Science,Work Life Balance,Data Scientist,Data Analyst,AI Engineer
+"Public Speaking, UI/UX, C++",Business,Creative,Independent,Beginner,High,Economics,Innovation,Graphic Designer,Product Designer,UI UX Designer
+"Data Analysis, Cybersecurity, Public Speaking",Design,Creative,Independent,Beginner,Medium,Design,Innovation,Graphic Designer,UI UX Designer,Product Designer
+"Graphic Design, Communication, UI/UX",Business,Analytical,Hybrid,Advanced,Medium,Economics,Freelancing,Product Designer,Graphic Designer,UI UX Designer
+"UI/UX, Machine Learning, Digital Marketing",Marketing,Extrovert,Team Work,Intermediate,Medium,Economics,Research,Data Analyst,Data Scientist,AI Engineer
+"Graphic Design, UI/UX, Cloud Computing",Content Creation,Innovative,Remote Friendly,Beginner,Low,Mathematics,Job Security,UI UX Designer,Product Designer,Graphic Designer
+"JavaScript, UI/UX, Excel",Design,Introvert,Independent,Advanced,Medium,Economics,Creativity,Graphic Designer,UI UX Designer,Product Designer
+"Leadership, Statistics, UI/UX",Design,Innovative,Team Work,Advanced,Low,Statistics,Work Life Balance,Graphic Designer,UI UX Designer,Product Designer
+"Digital Marketing, Machine Learning, Python",Networking,Introvert,Hybrid,Intermediate,Medium,Design,Work Life Balance,Data Scientist,Data Analyst,AI Engineer
+"Communication, HTML CSS, SQL",Business,Analytical,Team Work,Intermediate,High,Economics,Innovation,Consultant,Business Analyst,Product Manager
+"Machine Learning, JavaScript, Graphic Design",Business,Extrovert,Remote Friendly,Advanced,High,Business Studies,Innovation,AI Engineer,Data Analyst,Data Scientist
+"UI/UX, Cybersecurity, HTML CSS",Healthcare Tech,Extrovert,Hybrid,Intermediate,High,Physics,Research,UI UX Designer,Product Designer,Graphic Designer
+"Statistics, Leadership, HTML CSS",Networking,Innovative,Remote Friendly,Intermediate,Medium,Mathematics,Innovation,Network Engineer,Cloud Engineer,Cybersecurity Analyst
+"Data Analysis, Python, Statistics",Content Creation,Creative,Independent,Intermediate,Medium,Design,High Salary,Data Analyst,Data Scientist,AI Engineer
+"Leadership, Excel, Python",Data Science,Introvert,Hybrid,Intermediate,Medium,Computer Science,Innovation,Data Scientist,Data Analyst,AI Engineer
+"Business Analysis, Cybersecurity, Communication",Business,Innovative,Independent,Intermediate,Low,Design,Leadership,Product Manager,Business Analyst,Consultant
+"UI/UX, Statistics, Business Analysis",Healthcare Tech,Extrovert,Independent,Beginner,High,Statistics,Leadership,UI UX Designer,Product Designer,Graphic Designer
+"Cybersecurity, Cloud Computing, Python",Marketing,Innovative,Independent,Advanced,Low,Statistics,Freelancing,Data Scientist,AI Engineer,Data Analyst
+"Python, Public Speaking, Leadership",Design,Extrovert,Team Work,Intermediate,High,Mathematics,Work Life Balance,AI Engineer,Data Analyst,Data Scientist
+"Graphic Design, HTML CSS, Digital Marketing",Marketing,Creative,Team Work,Advanced,Medium,Statistics,Creativity,Product Designer,UI UX Designer,Graphic Designer
+"Leadership, Data Analysis, HTML CSS",Artificial Intelligence,Analytical,Team Work,Intermediate,Medium,Business Studies,Research,Web Developer,Software Engineer,Cloud Engineer
+"Statistics, Excel, Leadership",Software Development,Analytical,Remote Friendly,Beginner,Low,Mathematics,Research,SEO Specialist,Content Strategist,Digital Marketer
+"Cybersecurity, Java, Statistics",Networking,Extrovert,Hybrid,Beginner,Low,Statistics,Freelancing,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"Java, C++, Problem Solving",Content Creation,Introvert,Independent,Beginner,Medium,Mathematics,Creativity,Consultant,Product Manager,Business Analyst
+"Excel, Problem Solving, Cloud Computing",Design,Leadership,Remote Friendly,Intermediate,Low,Design,Innovation,Graphic Designer,Product Designer,UI UX Designer
+"Data Analysis, UI/UX, Business Analysis",Business,Extrovert,Hybrid,Beginner,High,Design,Creativity,UI UX Designer,Graphic Designer,Product Designer
+"Java, Public Speaking, Digital Marketing",Marketing,Creative,Team Work,Intermediate,Low,Mathematics,Freelancing,Content Strategist,Digital Marketer,SEO Specialist
+"Statistics, Public Speaking, Digital Marketing",Content Creation,Creative,Hybrid,Beginner,Medium,Business Studies,High Salary,SEO Specialist,Content Strategist,Digital Marketer
+"HTML CSS, Problem Solving, UI/UX",Design,Introvert,Team Work,Intermediate,Medium,Design,Creativity,UI UX Designer,Graphic Designer,Product Designer
+"HTML CSS, Leadership, Excel",Data Science,Team Player,Remote Friendly,Intermediate,Low,Business Studies,Creativity,Data Scientist,Data Analyst,AI Engineer
+"Cybersecurity, Public Speaking, C++",Business,Logical,Independent,Advanced,Medium,Design,Job Security,Business Analyst,Product Manager,Consultant
+"UI/UX, Statistics, HTML CSS",Networking,Logical,Team Work,Beginner,Medium,Statistics,Creativity,Graphic Designer,UI UX Designer,Product Designer
+"Data Analysis, JavaScript, Statistics",Design,Logical,Remote Friendly,Advanced,High,Statistics,Creativity,Graphic Designer,Product Designer,UI UX Designer
+"Excel, Python, JavaScript",Research,Extrovert,Hybrid,Intermediate,Medium,Design,Innovation,Data Scientist,Data Analyst,AI Engineer
+"Public Speaking, HTML CSS, Excel",Artificial Intelligence,Logical,Independent,Intermediate,Medium,Physics,Leadership,Software Engineer,Cloud Engineer,Web Developer
+"Python, HTML CSS, JavaScript",Finance,Team Player,Hybrid,Beginner,High,Business Studies,Job Security,AI Engineer,Data Analyst,Data Scientist
+"Java, UI/UX, Cloud Computing",Research,Extrovert,Independent,Intermediate,Low,Statistics,Innovation,UI UX Designer,Product Designer,Graphic Designer
+"Cloud Computing, HTML CSS, Excel",Design,Analytical,Hybrid,Beginner,Medium,Economics,Innovation,Graphic Designer,Product Designer,UI UX Designer
+"Cybersecurity, Graphic Design, Leadership",Finance,Leadership,Team Work,Beginner,Medium,Mathematics,Research,Graphic Designer,UI UX Designer,Product Designer
+"Statistics, UI/UX, Public Speaking",Business,Innovative,Team Work,Beginner,Medium,Design,Research,Product Designer,UI UX Designer,Graphic Designer
+"Communication, Digital Marketing, Python",Data Science,Innovative,Independent,Beginner,Medium,Design,Job Security,AI Engineer,Data Scientist,Data Analyst
+"JavaScript, Leadership, Digital Marketing",Healthcare Tech,Extrovert,Independent,Intermediate,Medium,Computer Science,High Salary,Digital Marketer,SEO Specialist,Content Strategist
+"SQL, Data Analysis, JavaScript",Healthcare Tech,Introvert,Independent,Advanced,High,Business Studies,Innovation,Cloud Engineer,Web Developer,Software Engineer
+"SQL, Graphic Design, Excel",Content Creation,Extrovert,Team Work,Beginner,Medium,Statistics,Creativity,Product Designer,UI UX Designer,Graphic Designer
+"Statistics, Cybersecurity, Cloud Computing",Networking,Extrovert,Independent,Intermediate,Low,Mathematics,Research,Network Engineer,Cloud Engineer,Cybersecurity Analyst
+"JavaScript, Machine Learning, Cybersecurity",Healthcare Tech,Team Player,Team Work,Beginner,High,Physics,High Salary,Data Scientist,Data Analyst,AI Engineer
+"Communication, Public Speaking, Cybersecurity",Healthcare Tech,Leadership,Remote Friendly,Intermediate,High,Economics,Job Security,Cloud Engineer,Network Engineer,Cybersecurity Analyst
+"Digital Marketing, Data Analysis, Cybersecurity",Software Development,Team Player,Independent,Intermediate,Low,Business Studies,Research,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"Java, UI/UX, Machine Learning",Marketing,Analytical,Team Work,Advanced,Low,Economics,Innovation,Data Scientist,Data Analyst,AI Engineer
+"Public Speaking, Machine Learning, Problem Solving",Content Creation,Introvert,Independent,Beginner,Low,Design,Leadership,Data Analyst,Data Scientist,AI Engineer
+"SQL, Business Analysis, Public Speaking",Design,Introvert,Team Work,Advanced,Low,Physics,Research,Graphic Designer,Product Designer,UI UX Designer
+"UI/UX, Excel, Java",Data Science,Leadership,Team Work,Beginner,Medium,Physics,Freelancing,Data Analyst,AI Engineer,Data Scientist
+"Cybersecurity, Public Speaking, JavaScript",Healthcare Tech,Leadership,Hybrid,Advanced,Medium,Design,Work Life Balance,Network Engineer,Cloud Engineer,Cybersecurity Analyst
+"Data Analysis, HTML CSS, Machine Learning",Design,Creative,Remote Friendly,Advanced,High,Economics,Freelancing,AI Engineer,Data Analyst,Data Scientist
+"Problem Solving, Python, Business Analysis",Networking,Leadership,Independent,Beginner,Medium,Business Studies,Innovation,Data Analyst,AI Engineer,Data Scientist
+"Digital Marketing, Data Analysis, Python",Finance,Logical,Hybrid,Beginner,Low,Economics,Job Security,Data Scientist,Data Analyst,AI Engineer
+"UI/UX, SQL, Public Speaking",Artificial Intelligence,Logical,Remote Friendly,Advanced,Medium,Economics,Creativity,Graphic Designer,UI UX Designer,Product Designer
+"UI/UX, Digital Marketing, Business Analysis",Software Development,Creative,Remote Friendly,Advanced,High,Design,Innovation,Product Designer,Graphic Designer,UI UX Designer
+"Graphic Design, Data Analysis, Cybersecurity",Creative Arts,Logical,Remote Friendly,Beginner,Low,Computer Science,Innovation,UI UX Designer,Product Designer,Graphic Designer
+"Machine Learning, C++, HTML CSS",Data Science,Extrovert,Remote Friendly,Intermediate,High,Computer Science,Research,Data Scientist,Data Analyst,AI Engineer
+"Public Speaking, JavaScript, Python",Content Creation,Team Player,Team Work,Beginner,Medium,Design,High Salary,Data Scientist,Data Analyst,AI Engineer
+"Communication, HTML CSS, JavaScript",Software Development,Innovative,Independent,Intermediate,Low,Economics,Leadership,Software Engineer,Web Developer,Cloud Engineer
+"Communication, Public Speaking, UI/UX",Design,Leadership,Remote Friendly,Intermediate,High,Physics,Leadership,Product Designer,UI UX Designer,Graphic Designer
+"UI/UX, Statistics, Excel",Content Creation,Introvert,Remote Friendly,Advanced,Medium,Physics,Job Security,Graphic Designer,UI UX Designer,Product Designer
+"Public Speaking, Communication, Machine Learning",Finance,Innovative,Independent,Advanced,High,Business Studies,High Salary,Data Scientist,Data Analyst,AI Engineer
+"Leadership, Data Analysis, Communication",Research,Team Player,Hybrid,Advanced,Medium,Design,Freelancing,Product Designer,Graphic Designer,UI UX Designer
+"HTML CSS, Public Speaking, Java",Healthcare Tech,Team Player,Hybrid,Advanced,Low,Computer Science,Research,Web Developer,Software Engineer,Cloud Engineer
+"UI/UX, Data Analysis, Graphic Design",Marketing,Creative,Team Work,Beginner,Medium,Computer Science,Work Life Balance,UI UX Designer,Product Designer,Graphic Designer
+"HTML CSS, UI/UX, Communication",Software Development,Creative,Remote Friendly,Intermediate,High,Mathematics,Job Security,Product Designer,Graphic Designer,UI UX Designer
+"Data Analysis, Excel, Java",Healthcare Tech,Introvert,Hybrid,Advanced,High,Design,High Salary,Network Engineer,Cybersecurity Analyst,Cloud Engineer
+"HTML CSS, Cloud Computing, Problem Solving",Creative Arts,Analytical,Remote Friendly,Intermediate,High,Economics,Creativity,Web Developer,Software Engineer,Cloud Engineer
+"Cybersecurity, Public Speaking, HTML CSS",Finance,Team Player,Independent,Intermediate,Low,Mathematics,Research,Network Engineer,Cloud Engineer,Cybersecurity Analyst
+"Python, JavaScript, Data Analysis",Data Science,Extrovert,Hybrid,Advanced,Low,Economics,Innovation,AI Engineer,Data Analyst,Data Scientist
+"Public Speaking, Python, Excel",Business,Extrovert,Hybrid,Advanced,Low,Computer Science,High Salary,AI Engineer,Data Scientist,Data Analyst
+"Excel, Public Speaking, SQL",Artificial Intelligence,Analytical,Team Work,Intermediate,Medium,Business Studies,Work Life Balance,Digital Marketer,Content Strategist,SEO Specialist
+"UI/UX, Statistics, Cloud Computing",Artificial Intelligence,Extrovert,Team Work,Beginner,High,Economics,Job Security,UI UX Designer,Graphic Designer,Product Designer
+"Public Speaking, Cloud Computing, HTML CSS",Marketing,Team Player,Remote Friendly,Beginner,Low,Design,Work Life Balance,Digital Marketer,SEO Specialist,Content Strategist
+"Problem Solving, Business Analysis, Cybersecurity",Networking,Team Player,Team Work,Beginner,Medium,Computer Science,Work Life Balance,Product Manager,Consultant,Business Analyst
+"UI/UX, Machine Learning, SQL",Software Development,Introvert,Independent,Advanced,Low,Design,Creativity,Data Analyst,Data Scientist,AI Engineer
+"Python, Statistics, Business Analysis",Design,Team Player,Hybrid,Advanced,Low,Design,Creativity,Data Analyst,AI Engineer,Data Scientist
+"Cloud Computing, Digital Marketing, JavaScript",Data Science,Extrovert,Independent,Advanced,High,Economics,Freelancing,AI Engineer,Data Analyst,Data Scientist
+"Business Analysis, Digital Marketing, Communication",Creative Arts,Extrovert,Team Work,Advanced,High,Physics,High Salary,Business Analyst,Product Manager,Consultant
+"UI/UX, Problem Solving, HTML CSS",Business,Innovative,Team Work,Advanced,High,Physics,Innovation,Product Designer,Graphic Designer,UI UX Designer
+"Excel, JavaScript, Leadership",Research,Extrovert,Team Work,Intermediate,Medium,Computer Science,Innovation,Web Developer,Cloud Engineer,Software Engineer
+"Leadership, Cybersecurity, SQL",Content Creation,Leadership,Independent,Advanced,Medium,Statistics,Innovation,Cloud Engineer,Cybersecurity Analyst,Network Engineer
+"Cloud Computing, Business Analysis, Public Speaking",Software Development,Extrovert,Independent,Beginner,High,Computer Science,Freelancing,Consultant,Product Manager,Business Analyst
+"Cloud Computing, Business Analysis, Public Speaking",Networking,Team Player,Independent,Intermediate,High,Statistics,Freelancing,Business Analyst,Consultant,Product Manager
+"Python, Public Speaking, Digital Marketing",Design,Extrovert,Team Work,Intermediate,High,Mathematics,Research,Data Scientist,Data Analyst,AI Engineer
+"Business Analysis, Java, Excel",Software Development,Team Player,Remote Friendly,Advanced,Medium,Economics,High Salary,Consultant,Product Manager,Business Analyst
+"Cybersecurity, SQL, Problem Solving",Networking,Logical,Remote Friendly,Intermediate,Medium,Business Studies,Leadership,Cloud Engineer,Cybersecurity Analyst,Network Engineer
+"Java, Cloud Computing, Cybersecurity",Creative Arts,Innovative,Remote Friendly,Beginner,Low,Design,Work Life Balance,Cloud Engineer,Network Engineer,Cybersecurity Analyst
+"Graphic Design, Communication, C++",Data Science,Innovative,Remote Friendly,Advanced,Low,Computer Science,High Salary,Data Analyst,Data Scientist,AI Engineer
+"Cloud Computing, JavaScript, Excel",Data Science,Logical,Independent,Beginner,Low,Statistics,Work Life Balance,Data Analyst,AI Engineer,Data Scientist
+"C++, Graphic Design, UI/UX",Artificial Intelligence,Leadership,Team Work,Intermediate,Medium,Design,Freelancing,Product Designer,Graphic Designer,UI UX Designer
+"Digital Marketing, UI/UX, Public Speaking",Business,Introvert,Hybrid,Intermediate,Low,Business Studies,Work Life Balance,UI UX Designer,Graphic Designer,Product Designer
+"Public Speaking, Statistics, Cybersecurity",Artificial Intelligence,Analytical,Team Work,Intermediate,High,Economics,Innovation,Network Engineer,Cloud Engineer,Cybersecurity Analyst
+"Problem Solving, Leadership, Cloud Computing",Finance,Leadership,Independent,Beginner,Medium,Physics,Work Life Balance,Software Engineer,Cloud Engineer,Web Developer
+"Machine Learning, UI/UX, C++",Research,Extrovert,Independent,Beginner,High,Physics,Work Life Balance,Data Scientist,AI Engineer,Data Analyst
+"Python, HTML CSS, C++",Marketing,Team Player,Independent,Intermediate,Low,Physics,Freelancing,AI Engineer,Data Scientist,Data Analyst
+"C++, Java, Graphic Design",Creative Arts,Innovative,Team Work,Advanced,High,Computer Science,Work Life Balance,Product Designer,UI UX Designer,Graphic Designer
+"UI/UX, Communication, JavaScript",Marketing,Extrovert,Remote Friendly,Intermediate,High,Business Studies,Job Security,Graphic Designer,UI UX Designer,Product Designer
+"Cybersecurity, Machine Learning, C++",Healthcare Tech,Analytical,Remote Friendly,Beginner,High,Economics,Work Life Balance,Data Analyst,AI Engineer,Data Scientist
+"SQL, Cybersecurity, Public Speaking",Data Science,Team Player,Remote Friendly,Beginner,Low,Economics,Freelancing,Data Scientist,AI Engineer,Data Analyst
+"Java, Graphic Design, JavaScript",Healthcare Tech,Logical,Independent,Advanced,High,Economics,Leadership,Graphic Designer,Product Designer,UI UX Designer
+"Business Analysis, HTML CSS, Graphic Design",Networking,Team Player,Remote Friendly,Advanced,Medium,Computer Science,Freelancing,Product Designer,Graphic Designer,UI UX Designer
+"SQL, Cybersecurity, Excel",Research,Analytical,Hybrid,Advanced,Medium,Economics,High Salary,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"Leadership, Graphic Design, Public Speaking",Design,Logical,Team Work,Advanced,High,Mathematics,Freelancing,Graphic Designer,Product Designer,UI UX Designer
+"Communication, JavaScript, SQL",Marketing,Logical,Remote Friendly,Beginner,High,Design,Innovation,Content Strategist,Digital Marketer,SEO Specialist
+"JavaScript, C++, Cloud Computing",Business,Logical,Team Work,Beginner,Low,Mathematics,Work Life Balance,Product Manager,Consultant,Business Analyst
+"Cloud Computing, JavaScript, Python",Healthcare Tech,Creative,Team Work,Intermediate,Medium,Design,Leadership,Data Scientist,AI Engineer,Data Analyst
+"Public Speaking, SQL, UI/UX",Artificial Intelligence,Analytical,Independent,Intermediate,High,Physics,Creativity,UI UX Designer,Product Designer,Graphic Designer
+"Cloud Computing, Digital Marketing, Statistics",Data Science,Logical,Hybrid,Beginner,Low,Business Studies,Creativity,Data Scientist,Data Analyst,AI Engineer
+"Cybersecurity, Problem Solving, C++",Data Science,Analytical,Independent,Beginner,Low,Economics,High Salary,Data Scientist,Data Analyst,AI Engineer
+"Java, Problem Solving, JavaScript",Software Development,Team Player,Remote Friendly,Advanced,High,Mathematics,Research,Cloud Engineer,Software Engineer,Web Developer
+"Cybersecurity, Public Speaking, Machine Learning",Marketing,Analytical,Remote Friendly,Advanced,Medium,Mathematics,High Salary,Data Analyst,AI Engineer,Data Scientist
+"Data Analysis, Java, JavaScript",Networking,Introvert,Independent,Advanced,Low,Statistics,Leadership,Network Engineer,Cloud Engineer,Cybersecurity Analyst
+"Digital Marketing, Machine Learning, UI/UX",Design,Logical,Team Work,Intermediate,Low,Design,Work Life Balance,AI Engineer,Data Scientist,Data Analyst
+"Python, Public Speaking, Cybersecurity",Design,Creative,Independent,Advanced,Medium,Statistics,Innovation,AI Engineer,Data Scientist,Data Analyst
+"SQL, Problem Solving, Communication",Creative Arts,Introvert,Hybrid,Beginner,Medium,Design,Research,SEO Specialist,Content Strategist,Digital Marketer
+"Excel, Problem Solving, JavaScript",Finance,Creative,Team Work,Beginner,Medium,Computer Science,Job Security,Web Developer,Software Engineer,Cloud Engineer
+"Business Analysis, Graphic Design, Python",Finance,Creative,Team Work,Beginner,Medium,Business Studies,Innovation,Data Scientist,AI Engineer,Data Analyst
+"Leadership, Python, C++",Research,Extrovert,Remote Friendly,Beginner,High,Computer Science,Innovation,Data Analyst,Data Scientist,AI Engineer
+"Problem Solving, Leadership, JavaScript",Healthcare Tech,Team Player,Hybrid,Advanced,Low,Economics,Job Security,Cloud Engineer,Web Developer,Software Engineer
+"Graphic Design, Public Speaking, Statistics",Artificial Intelligence,Team Player,Hybrid,Beginner,Medium,Mathematics,High Salary,Product Designer,UI UX Designer,Graphic Designer
+"Cloud Computing, Java, SQL",Business,Creative,Remote Friendly,Advanced,Medium,Design,Work Life Balance,Consultant,Business Analyst,Product Manager
+"Data Analysis, Graphic Design, Machine Learning",Networking,Innovative,Team Work,Beginner,Medium,Economics,Creativity,AI Engineer,Data Scientist,Data Analyst
+"Public Speaking, Excel, Cybersecurity",Artificial Intelligence,Introvert,Team Work,Beginner,Medium,Computer Science,Creativity,Network Engineer,Cloud Engineer,Cybersecurity Analyst
+"Cloud Computing, SQL, UI/UX",Marketing,Innovative,Remote Friendly,Intermediate,Medium,Physics,Research,UI UX Designer,Product Designer,Graphic Designer
+"Public Speaking, UI/UX, Cybersecurity",Networking,Team Player,Hybrid,Beginner,Medium,Business Studies,Work Life Balance,Product Designer,UI UX Designer,Graphic Designer
+"Python, Excel, Graphic Design",Software Development,Leadership,Team Work,Intermediate,High,Statistics,Job Security,Data Analyst,AI Engineer,Data Scientist
+"Excel, Machine Learning, Java",Creative Arts,Introvert,Independent,Intermediate,High,Business Studies,Creativity,AI Engineer,Data Analyst,Data Scientist
+"Machine Learning, Statistics, C++",Finance,Leadership,Remote Friendly,Advanced,Medium,Economics,High Salary,Data Scientist,AI Engineer,Data Analyst
+"Machine Learning, HTML CSS, Digital Marketing",Software Development,Analytical,Remote Friendly,Advanced,Medium,Design,Creativity,AI Engineer,Data Scientist,Data Analyst
+"Graphic Design, JavaScript, Public Speaking",Software Development,Logical,Hybrid,Beginner,Medium,Physics,Research,Graphic Designer,Product Designer,UI UX Designer
+"Data Analysis, Excel, Digital Marketing",Networking,Creative,Independent,Beginner,High,Statistics,Innovation,Network Engineer,Cybersecurity Analyst,Cloud Engineer
+"Communication, Cybersecurity, C++",Creative Arts,Team Player,Team Work,Advanced,High,Statistics,Leadership,Network Engineer,Cybersecurity Analyst,Cloud Engineer
+"HTML CSS, UI/UX, Digital Marketing",Research,Introvert,Hybrid,Intermediate,High,Physics,Freelancing,Product Designer,Graphic Designer,UI UX Designer
+"Cloud Computing, Cybersecurity, Machine Learning",Content Creation,Logical,Independent,Intermediate,High,Computer Science,Creativity,Data Analyst,AI Engineer,Data Scientist
+"JavaScript, UI/UX, HTML CSS",Design,Analytical,Remote Friendly,Beginner,Low,Business Studies,Research,UI UX Designer,Graphic Designer,Product Designer
+"Data Analysis, Python, SQL",Finance,Analytical,Team Work,Intermediate,High,Computer Science,Research,Data Scientist,Data Analyst,AI Engineer
+"Public Speaking, Problem Solving, Leadership",Artificial Intelligence,Team Player,Independent,Advanced,Low,Statistics,Job Security,Data Analyst,AI Engineer,Data Scientist
+"Python, Graphic Design, Problem Solving",Marketing,Extrovert,Remote Friendly,Intermediate,Low,Economics,Innovation,AI Engineer,Data Analyst,Data Scientist
+"Problem Solving, JavaScript, Data Analysis",Content Creation,Analytical,Independent,Advanced,High,Computer Science,Work Life Balance,Web Developer,Cloud Engineer,Software Engineer
+"Problem Solving, Data Analysis, Business Analysis",Artificial Intelligence,Introvert,Remote Friendly,Intermediate,Low,Physics,Research,Product Manager,Consultant,Business Analyst
+"Business Analysis, Python, Statistics",Research,Analytical,Remote Friendly,Beginner,Medium,Mathematics,Leadership,AI Engineer,Data Scientist,Data Analyst
+"Python, Problem Solving, Data Analysis",Artificial Intelligence,Logical,Independent,Intermediate,Low,Mathematics,High Salary,Data Scientist,Data Analyst,AI Engineer
+"C++, Java, Leadership",Healthcare Tech,Creative,Remote Friendly,Beginner,Medium,Physics,Innovation,Cloud Engineer,Cybersecurity Analyst,Network Engineer
+"HTML CSS, Communication, C++",Business,Extrovert,Remote Friendly,Advanced,Medium,Physics,High Salary,Consultant,Business Analyst,Product Manager
+"JavaScript, Cybersecurity, Communication",Research,Leadership,Hybrid,Intermediate,Medium,Design,Freelancing,Cloud Engineer,Cybersecurity Analyst,Network Engineer
+"HTML CSS, Leadership, UI/UX",Creative Arts,Logical,Hybrid,Intermediate,Low,Economics,Freelancing,Graphic Designer,UI UX Designer,Product Designer
+"Java, Statistics, Machine Learning",Design,Innovative,Remote Friendly,Advanced,Low,Design,Job Security,Data Analyst,AI Engineer,Data Scientist
+"Digital Marketing, Data Analysis, Machine Learning",Data Science,Analytical,Hybrid,Beginner,High,Design,Research,Data Scientist,AI Engineer,Data Analyst
+"SQL, C++, Statistics",Research,Extrovert,Team Work,Intermediate,High,Business Studies,Freelancing,Graphic Designer,Product Designer,UI UX Designer
+"Graphic Design, JavaScript, Communication",Healthcare Tech,Team Player,Hybrid,Advanced,Low,Physics,High Salary,Product Designer,UI UX Designer,Graphic Designer
+"Graphic Design, Digital Marketing, Communication",Business,Leadership,Team Work,Intermediate,Low,Physics,Freelancing,UI UX Designer,Graphic Designer,Product Designer
+"Data Analysis, Cybersecurity, Communication",Healthcare Tech,Team Player,Independent,Advanced,Low,Physics,Job Security,Network Engineer,Cybersecurity Analyst,Cloud Engineer
+"Python, Cybersecurity, Problem Solving",Creative Arts,Creative,Team Work,Intermediate,High,Physics,Job Security,AI Engineer,Data Scientist,Data Analyst
+"Graphic Design, Problem Solving, JavaScript",Creative Arts,Extrovert,Hybrid,Advanced,High,Mathematics,Leadership,Graphic Designer,Product Designer,UI UX Designer
+"Problem Solving, SQL, Data Analysis",Research,Logical,Remote Friendly,Advanced,Low,Statistics,Innovation,Cloud Engineer,Network Engineer,Cybersecurity Analyst
+"C++, Java, Graphic Design",Healthcare Tech,Innovative,Team Work,Advanced,Medium,Design,Research,UI UX Designer,Graphic Designer,Product Designer
+"Python, Problem Solving, Graphic Design",Data Science,Creative,Independent,Intermediate,Low,Design,Research,Data Scientist,AI Engineer,Data Analyst
+"Graphic Design, UI/UX, Data Analysis",Finance,Extrovert,Hybrid,Advanced,High,Design,Innovation,Product Designer,UI UX Designer,Graphic Designer
+"Public Speaking, SQL, C++",Finance,Innovative,Team Work,Beginner,High,Statistics,Innovation,Product Designer,UI UX Designer,Graphic Designer
+"Data Analysis, SQL, Communication",Business,Leadership,Team Work,Advanced,Medium,Mathematics,Work Life Balance,Consultant,Business Analyst,Product Manager
+"Communication, SQL, JavaScript",Healthcare Tech,Leadership,Remote Friendly,Advanced,Low,Computer Science,High Salary,Web Developer,Software Engineer,Cloud Engineer
+"Communication, SQL, HTML CSS",Design,Innovative,Independent,Advanced,High,Physics,Work Life Balance,Product Designer,UI UX Designer,Graphic Designer
+"Excel, C++, Cybersecurity",Healthcare Tech,Leadership,Independent,Beginner,High,Statistics,Job Security,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"Data Analysis, UI/UX, Problem Solving",Software Development,Extrovert,Team Work,Beginner,Medium,Mathematics,Innovation,Product Designer,UI UX Designer,Graphic Designer
+"Digital Marketing, SQL, HTML CSS",Design,Logical,Team Work,Advanced,High,Computer Science,Innovation,Graphic Designer,Product Designer,UI UX Designer
+"Python, SQL, C++",Finance,Analytical,Independent,Beginner,Medium,Mathematics,Innovation,Data Scientist,AI Engineer,Data Analyst
+"Cybersecurity, Java, Data Analysis",Marketing,Team Player,Hybrid,Beginner,Low,Computer Science,Leadership,Cybersecurity Analyst,Cloud Engineer,Network Engineer
+"Public Speaking, HTML CSS, Excel",Finance,Creative,Independent,Beginner,Medium,Mathematics,Job Security,Web Developer,Software Engineer,Cloud Engineer
+"Graphic Design, Cybersecurity, UI/UX",Data Science,Analytical,Team Work,Advanced,Medium,Business Studies,High Salary,AI Engineer,Data Analyst,Data Scientist
+"Cybersecurity, Business Analysis, Graphic Design",Healthcare Tech,Introvert,Remote Friendly,Intermediate,Low,Business Studies,High Salary,Graphic Designer,UI UX Designer,Product Designer
+"Data Analysis, SQL, Machine Learning",Business,Team Player,Remote Friendly,Advanced,Low,Mathematics,Job Security,AI Engineer,Data Analyst,Data Scientist
+"Problem Solving, JavaScript, Python",Research,Introvert,Team Work,Beginner,High,Statistics,Innovation,Data Analyst,Data Scientist,AI Engineer
+"Data Analysis, UI/UX, Public Speaking",Software Development,Leadership,Team Work,Advanced,High,Business Studies,Creativity,Product Designer,UI UX Designer,Graphic Designer
+"Communication, Cloud Computing, HTML CSS",Artificial Intelligence,Creative,Hybrid,Advanced,Medium,Mathematics,Creativity,Cloud Engineer,Software Engineer,Web Developer
+"Business Analysis, SQL, Python",Artificial Intelligence,Team Player,Independent,Beginner,Low,Business Studies,Innovation,Data Analyst,Data Scientist,AI Engineer
+"SQL, Business Analysis, UI/UX",Networking,Innovative,Team Work,Advanced,Low,Design,Freelancing,Product Designer,Graphic Designer,UI UX Designer
+"Business Analysis, HTML CSS, Leadership",Healthcare Tech,Extrovert,Remote Friendly,Beginner,High,Statistics,Research,Consultant,Business Analyst,Product Manager
+"Statistics, Excel, Java",Business,Team Player,Remote Friendly,Intermediate,Low,Business Studies,Research,Product Manager,Business Analyst,Consultant
+"Data Analysis, Leadership, Java",Networking,Analytical,Team Work,Advanced,Medium,Computer Science,High Salary,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"Graphic Design, C++, Digital Marketing",Networking,Innovative,Team Work,Intermediate,Medium,Physics,Freelancing,Product Designer,UI UX Designer,Graphic Designer
+"Digital Marketing, Cybersecurity, SQL",Business,Introvert,Independent,Advanced,High,Computer Science,Freelancing,Product Manager,Consultant,Business Analyst
+"Public Speaking, Statistics, Cybersecurity",Data Science,Extrovert,Team Work,Intermediate,High,Computer Science,Freelancing,Data Scientist,AI Engineer,Data Analyst
+"Graphic Design, UI/UX, Public Speaking",Creative Arts,Extrovert,Hybrid,Intermediate,High,Physics,High Salary,UI UX Designer,Product Designer,Graphic Designer
+"SQL, Graphic Design, Python",Software Development,Extrovert,Hybrid,Advanced,High,Statistics,Job Security,Data Analyst,Data Scientist,AI Engineer
+"JavaScript, Problem Solving, Communication",Finance,Analytical,Independent,Beginner,Medium,Physics,Research,Web Developer,Cloud Engineer,Software Engineer
+"Statistics, JavaScript, Problem Solving",Healthcare Tech,Introvert,Remote Friendly,Intermediate,High,Design,Job Security,Web Developer,Cloud Engineer,Software Engineer
+"JavaScript, UI/UX, Cloud Computing",Networking,Leadership,Remote Friendly,Intermediate,Medium,Physics,High Salary,Graphic Designer,UI UX Designer,Product Designer
+"SQL, Cybersecurity, Public Speaking",Business,Analytical,Hybrid,Beginner,Low,Mathematics,Research,Consultant,Product Manager,Business Analyst
+"Digital Marketing, Graphic Design, Python",Content Creation,Innovative,Remote Friendly,Beginner,Medium,Business Studies,Research,Data Scientist,Data Analyst,AI Engineer
+"Business Analysis, Communication, Python",Marketing,Creative,Team Work,Advanced,Low,Mathematics,Innovation,AI Engineer,Data Scientist,Data Analyst
+"JavaScript, Public Speaking, Leadership",Design,Leadership,Hybrid,Advanced,Low,Economics,Leadership,UI UX Designer,Product Designer,Graphic Designer
+"UI/UX, Data Analysis, Cloud Computing",Marketing,Team Player,Remote Friendly,Intermediate,Low,Statistics,High Salary,Graphic Designer,UI UX Designer,Product Designer
+"Python, Java, Excel",Creative Arts,Leadership,Hybrid,Advanced,High,Computer Science,Research,Data Analyst,Data Scientist,AI Engineer
+"Digital Marketing, Public Speaking, Leadership",Finance,Innovative,Remote Friendly,Advanced,Low,Economics,Creativity,Content Strategist,SEO Specialist,Digital Marketer
+"Business Analysis, HTML CSS, Excel",Healthcare Tech,Analytical,Independent,Beginner,High,Business Studies,Creativity,Business Analyst,Product Manager,Consultant
+"Excel, JavaScript, SQL",Business,Logical,Hybrid,Advanced,Low,Statistics,Work Life Balance,Consultant,Business Analyst,Product Manager
+"Python, SQL, Graphic Design",Healthcare Tech,Leadership,Hybrid,Beginner,Medium,Design,Creativity,Data Analyst,Data Scientist,AI Engineer
+"Python, Data Analysis, Graphic Design",Healthcare Tech,Introvert,Team Work,Advanced,Medium,Mathematics,Innovation,Data Scientist,AI Engineer,Data Analyst
+"Data Analysis, Excel, Problem Solving",Research,Innovative,Team Work,Intermediate,High,Business Studies,Creativity,AI Engineer,Data Analyst,Data Scientist
+"Communication, Business Analysis, Problem Solving",Research,Team Player,Hybrid,Beginner,Medium,Design,Innovation,Consultant,Product Manager,Business Analyst
+"SQL, JavaScript, Cybersecurity",Healthcare Tech,Creative,Team Work,Beginner,High,Mathematics,Innovation,Network Engineer,Cybersecurity Analyst,Cloud Engineer
+"C++, Cloud Computing, Data Analysis",Business,Introvert,Hybrid,Intermediate,Medium,Statistics,High Salary,Business Analyst,Product Manager,Consultant
+"Public Speaking, Problem Solving, Graphic Design",Finance,Team Player,Independent,Advanced,Medium,Computer Science,Freelancing,Product Designer,UI UX Designer,Graphic Designer
+"Business Analysis, Graphic Design, Leadership",Healthcare Tech,Logical,Hybrid,Beginner,Low,Physics,High Salary,Product Designer,UI UX Designer,Graphic Designer
+"Problem Solving, Leadership, UI/UX",Networking,Extrovert,Hybrid,Advanced,Medium,Business Studies,High Salary,UI UX Designer,Graphic Designer,Product Designer
+"JavaScript, Business Analysis, Graphic Design",Creative Arts,Extrovert,Hybrid,Beginner,Medium,Computer Science,High Salary,UI UX Designer,Product Designer,Graphic Designer
+"UI/UX, SQL, Digital Marketing",Finance,Analytical,Hybrid,Intermediate,Low,Statistics,Creativity,UI UX Designer,Product Designer,Graphic Designer
+"Python, Data Analysis, UI/UX",Networking,Team Player,Remote Friendly,Beginner,High,Economics,High Salary,AI Engineer,Data Analyst,Data Scientist
+"UI/UX, Cybersecurity, Statistics",Healthcare Tech,Logical,Remote Friendly,Advanced,Medium,Physics,Innovation,Graphic Designer,Product Designer,UI UX Designer
+"UI/UX, Statistics, Excel",Data Science,Introvert,Independent,Beginner,Low,Physics,Creativity,AI Engineer,Data Scientist,Data Analyst
+"Java, Leadership, HTML CSS",Marketing,Innovative,Independent,Beginner,Low,Mathematics,Innovation,Content Strategist,Digital Marketer,SEO Specialist
+"Business Analysis, Statistics, SQL",Marketing,Introvert,Hybrid,Intermediate,Medium,Mathematics,Work Life Balance,Business Analyst,Product Manager,Consultant
+"Machine Learning, Leadership, Excel",Research,Innovative,Hybrid,Intermediate,Medium,Design,Work Life Balance,AI Engineer,Data Analyst,Data Scientist
+"Java, Cloud Computing, Cybersecurity",Marketing,Creative,Independent,Intermediate,High,Statistics,Innovation,Cloud Engineer,Cybersecurity Analyst,Network Engineer
+"Excel, Cybersecurity, Leadership",Data Science,Introvert,Hybrid,Beginner,High,Design,High Salary,Data Scientist,AI Engineer,Data Analyst
+"Graphic Design, Excel, JavaScript",Content Creation,Extrovert,Team Work,Advanced,Medium,Economics,Job Security,UI UX Designer,Graphic Designer,Product Designer
+"Python, Graphic Design, Business Analysis",Artificial Intelligence,Creative,Independent,Advanced,High,Computer Science,Leadership,Data Scientist,AI Engineer,Data Analyst
+"Public Speaking, Machine Learning, UI/UX",Creative Arts,Creative,Remote Friendly,Intermediate,High,Physics,Innovation,AI Engineer,Data Analyst,Data Scientist
+"Leadership, SQL, Digital Marketing",Data Science,Team Player,Hybrid,Intermediate,Low,Economics,Job Security,AI Engineer,Data Analyst,Data Scientist
+"Leadership, Communication, Problem Solving",Finance,Leadership,Hybrid,Advanced,High,Statistics,Freelancing,Product Manager,Business Analyst,Consultant
+"Graphic Design, UI/UX, HTML CSS",Content Creation,Creative,Remote Friendly,Beginner,Low,Computer Science,Innovation,Product Designer,Graphic Designer,UI UX Designer
+"Machine Learning, Cybersecurity, Java",Creative Arts,Creative,Remote Friendly,Advanced,Low,Economics,Freelancing,Data Analyst,Data Scientist,AI Engineer
+"HTML CSS, Cloud Computing, SQL",Marketing,Extrovert,Independent,Intermediate,Medium,Statistics,Work Life Balance,Content Strategist,SEO Specialist,Digital Marketer
+"Graphic Design, UI/UX, Communication",Business,Analytical,Remote Friendly,Intermediate,Medium,Design,Job Security,Product Designer,Graphic Designer,UI UX Designer
+"Excel, Public Speaking, Business Analysis",Creative Arts,Analytical,Hybrid,Beginner,High,Design,Freelancing,Product Manager,Consultant,Business Analyst
+"JavaScript, Business Analysis, Communication",Networking,Innovative,Independent,Advanced,Low,Statistics,Freelancing,Consultant,Product Manager,Business Analyst
+"Cybersecurity, C++, Python",Healthcare Tech,Extrovert,Hybrid,Beginner,Medium,Statistics,Creativity,Data Analyst,Data Scientist,AI Engineer
+"Digital Marketing, C++, Business Analysis",Content Creation,Extrovert,Team Work,Beginner,Low,Statistics,Creativity,Business Analyst,Product Manager,Consultant
+"HTML CSS, Statistics, Excel",Data Science,Creative,Remote Friendly,Intermediate,Medium,Economics,Leadership,AI Engineer,Data Scientist,Data Analyst
+"Graphic Design, C++, Python",Marketing,Extrovert,Remote Friendly,Advanced,High,Computer Science,Innovation,AI Engineer,Data Scientist,Data Analyst
+"Digital Marketing, Business Analysis, Java",Finance,Introvert,Hybrid,Beginner,Medium,Computer Science,Innovation,Product Manager,Business Analyst,Consultant
+"Communication, Excel, Digital Marketing",Research,Extrovert,Team Work,Advanced,Medium,Statistics,Research,SEO Specialist,Digital Marketer,Content Strategist
+"Data Analysis, UI/UX, Java",Research,Extrovert,Team Work,Advanced,High,Mathematics,Creativity,UI UX Designer,Graphic Designer,Product Designer
+"Data Analysis, Statistics, Digital Marketing",Networking,Team Player,Independent,Intermediate,High,Statistics,Research,Cloud Engineer,Cybersecurity Analyst,Network Engineer
+"C++, Digital Marketing, Cloud Computing",Healthcare Tech,Introvert,Team Work,Intermediate,Low,Computer Science,Freelancing,SEO Specialist,Content Strategist,Digital Marketer
+"Leadership, Cloud Computing, Java",Finance,Introvert,Team Work,Advanced,Low,Mathematics,Creativity,SEO Specialist,Digital Marketer,Content Strategist
+"UI/UX, Business Analysis, Problem Solving",Marketing,Analytical,Remote Friendly,Intermediate,Low,Statistics,High Salary,Graphic Designer,Product Designer,UI UX Designer
+"C++, Business Analysis, UI/UX",Marketing,Extrovert,Remote Friendly,Intermediate,Low,Mathematics,Creativity,UI UX Designer,Graphic Designer,Product Designer
+"Business Analysis, Graphic Design, HTML CSS",Finance,Innovative,Hybrid,Beginner,Medium,Business Studies,Creativity,Product Designer,UI UX Designer,Graphic Designer
+"Digital Marketing, Cloud Computing, Communication",Marketing,Introvert,Team Work,Intermediate,Low,Design,Work Life Balance,SEO Specialist,Digital Marketer,Content Strategist
+"Problem Solving, Graphic Design, Digital Marketing",Business,Leadership,Remote Friendly,Beginner,Low,Physics,High Salary,Product Designer,UI UX Designer,Graphic Designer
+"Cloud Computing, HTML CSS, SQL",Data Science,Team Player,Hybrid,Advanced,High,Computer Science,Research,AI Engineer,Data Scientist,Data Analyst
+"Data Analysis, Graphic Design, Communication",Finance,Introvert,Independent,Beginner,Low,Computer Science,High Salary,Graphic Designer,Product Designer,UI UX Designer
+"Cloud Computing, Excel, Data Analysis",Creative Arts,Extrovert,Team Work,Intermediate,Low,Economics,Innovation,Cloud Engineer,Software Engineer,Web Developer
+"Cybersecurity, HTML CSS, Problem Solving",Healthcare Tech,Analytical,Independent,Beginner,High,Economics,High Salary,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"Leadership, Cybersecurity, Business Analysis",Artificial Intelligence,Analytical,Remote Friendly,Advanced,Low,Business Studies,Work Life Balance,Consultant,Business Analyst,Product Manager
+"HTML CSS, Graphic Design, C++",Design,Logical,Hybrid,Beginner,Low,Business Studies,Job Security,Product Designer,UI UX Designer,Graphic Designer
+"Machine Learning, Public Speaking, Java",Business,Logical,Remote Friendly,Advanced,Medium,Business Studies,High Salary,AI Engineer,Data Scientist,Data Analyst
+"SQL, Business Analysis, Python",Creative Arts,Extrovert,Remote Friendly,Advanced,Medium,Design,Leadership,Data Scientist,AI Engineer,Data Analyst
+"Statistics, Python, SQL",Design,Creative,Independent,Intermediate,High,Physics,Creativity,Data Analyst,AI Engineer,Data Scientist
+"SQL, Statistics, Machine Learning",Research,Creative,Team Work,Advanced,Low,Statistics,Work Life Balance,Data Scientist,AI Engineer,Data Analyst
+"HTML CSS, Graphic Design, UI/UX",Data Science,Logical,Remote Friendly,Advanced,Low,Economics,Job Security,AI Engineer,Data Scientist,Data Analyst
+"JavaScript, Cybersecurity, C++",Data Science,Creative,Remote Friendly,Advanced,High,Business Studies,Leadership,Data Scientist,AI Engineer,Data Analyst
+"Cybersecurity, UI/UX, Python",Business,Analytical,Hybrid,Beginner,Low,Computer Science,Job Security,Data Analyst,AI Engineer,Data Scientist
+"Python, HTML CSS, Data Analysis",Data Science,Team Player,Hybrid,Beginner,High,Mathematics,High Salary,AI Engineer,Data Analyst,Data Scientist
+"Business Analysis, JavaScript, SQL",Healthcare Tech,Analytical,Team Work,Intermediate,High,Physics,Work Life Balance,Consultant,Business Analyst,Product Manager
+"UI/UX, Cybersecurity, Public Speaking",Data Science,Analytical,Remote Friendly,Advanced,Medium,Design,Creativity,Data Analyst,Data Scientist,AI Engineer
+"SQL, Leadership, C++",Healthcare Tech,Leadership,Hybrid,Intermediate,High,Mathematics,Freelancing,Graphic Designer,UI UX Designer,Product Designer
+"Cybersecurity, Cloud Computing, JavaScript",Software Development,Leadership,Remote Friendly,Advanced,Low,Mathematics,Innovation,Network Engineer,Cloud Engineer,Cybersecurity Analyst
+"Leadership, Digital Marketing, HTML CSS",Software Development,Logical,Independent,Beginner,Medium,Mathematics,Leadership,Digital Marketer,Content Strategist,SEO Specialist
+"Digital Marketing, Statistics, Problem Solving",Networking,Creative,Hybrid,Beginner,Low,Design,High Salary,Cybersecurity Analyst,Cloud Engineer,Network Engineer
+"Machine Learning, Cloud Computing, Cybersecurity",Artificial Intelligence,Logical,Hybrid,Beginner,Medium,Statistics,Creativity,Data Scientist,Data Analyst,AI Engineer
+"Business Analysis, Public Speaking, Cybersecurity",Creative Arts,Extrovert,Remote Friendly,Intermediate,Low,Statistics,Research,Business Analyst,Product Manager,Consultant
+"C++, SQL, Machine Learning",Software Development,Creative,Remote Friendly,Intermediate,Medium,Physics,Work Life Balance,AI Engineer,Data Analyst,Data Scientist
+"Problem Solving, C++, Communication",Content Creation,Leadership,Team Work,Intermediate,High,Business Studies,Freelancing,Cloud Engineer,Web Developer,Software Engineer
+"Excel, Graphic Design, Statistics",Networking,Innovative,Team Work,Intermediate,Medium,Economics,Innovation,Graphic Designer,UI UX Designer,Product Designer
+"Digital Marketing, Statistics, Excel",Creative Arts,Leadership,Team Work,Beginner,Medium,Computer Science,High Salary,Digital Marketer,Content Strategist,SEO Specialist
+"JavaScript, C++, Cloud Computing",Creative Arts,Analytical,Remote Friendly,Beginner,Medium,Business Studies,High Salary,Software Engineer,Cloud Engineer,Web Developer
+"Cybersecurity, Cloud Computing, Statistics",Design,Logical,Remote Friendly,Intermediate,High,Design,Work Life Balance,Graphic Designer,UI UX Designer,Product Designer
+"Digital Marketing, Data Analysis, UI/UX",Creative Arts,Innovative,Independent,Beginner,Medium,Statistics,Leadership,Graphic Designer,UI UX Designer,Product Designer
+"C++, Data Analysis, Public Speaking",Finance,Introvert,Remote Friendly,Advanced,Medium,Statistics,Innovation,Product Manager,Consultant,Business Analyst
+"Cloud Computing, Statistics, UI/UX",Finance,Analytical,Team Work,Intermediate,Low,Design,Job Security,Graphic Designer,Product Designer,UI UX Designer
+"Business Analysis, Problem Solving, UI/UX",Healthcare Tech,Analytical,Team Work,Advanced,Medium,Mathematics,Work Life Balance,Product Designer,UI UX Designer,Graphic Designer
+"Digital Marketing, C++, Public Speaking",Marketing,Analytical,Remote Friendly,Advanced,High,Design,Creativity,Content Strategist,SEO Specialist,Digital Marketer
+"C++, Public Speaking, SQL",Content Creation,Leadership,Hybrid,Intermediate,Low,Physics,Work Life Balance,AI Engineer,Data Scientist,Data Analyst
+"Statistics, Graphic Design, Machine Learning",Healthcare Tech,Leadership,Team Work,Beginner,Medium,Business Studies,Creativity,Data Scientist,AI Engineer,Data Analyst
+"Cybersecurity, Data Analysis, Public Speaking",Data Science,Team Player,Team Work,Intermediate,High,Business Studies,Work Life Balance,AI Engineer,Data Analyst,Data Scientist
+"C++, Graphic Design, Python",Creative Arts,Logical,Hybrid,Advanced,Medium,Economics,Innovation,AI Engineer,Data Scientist,Data Analyst
+"Excel, C++, Data Analysis",Marketing,Team Player,Remote Friendly,Intermediate,High,Business Studies,Research,Digital Marketer,Content Strategist,SEO Specialist
+"Digital Marketing, Communication, C++",Healthcare Tech,Leadership,Independent,Advanced,Low,Computer Science,High Salary,Content Strategist,Digital Marketer,SEO Specialist
+"JavaScript, Machine Learning, Java",Software Development,Extrovert,Team Work,Beginner,Medium,Mathematics,High Salary,Data Scientist,Data Analyst,AI Engineer
+"Statistics, JavaScript, Leadership",Networking,Logical,Hybrid,Beginner,Low,Computer Science,Job Security,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"HTML CSS, Python, JavaScript",Healthcare Tech,Team Player,Remote Friendly,Advanced,High,Design,Creativity,Data Scientist,AI Engineer,Data Analyst
+"Business Analysis, UI/UX, Excel",Research,Logical,Remote Friendly,Intermediate,Low,Mathematics,Innovation,Product Designer,Graphic Designer,UI UX Designer
+"HTML CSS, Cybersecurity, Excel",Research,Team Player,Team Work,Advanced,Low,Computer Science,Leadership,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"SQL, Statistics, Digital Marketing",Content Creation,Analytical,Independent,Advanced,Medium,Economics,Research,SEO Specialist,Content Strategist,Digital Marketer
+"Leadership, JavaScript, SQL",Business,Logical,Hybrid,Intermediate,High,Design,High Salary,Product Manager,Business Analyst,Consultant
+"Machine Learning, Data Analysis, HTML CSS",Healthcare Tech,Creative,Independent,Advanced,Medium,Design,Leadership,Data Analyst,Data Scientist,AI Engineer
+"Digital Marketing, Graphic Design, Cybersecurity",Software Development,Extrovert,Team Work,Advanced,Medium,Mathematics,Research,Graphic Designer,Product Designer,UI UX Designer
+"Public Speaking, HTML CSS, Machine Learning",Creative Arts,Leadership,Hybrid,Advanced,Low,Mathematics,High Salary,Data Scientist,Data Analyst,AI Engineer
+"C++, Python, Communication",Marketing,Creative,Remote Friendly,Beginner,Medium,Business Studies,Creativity,AI Engineer,Data Analyst,Data Scientist
+"Excel, C++, Data Analysis",Marketing,Innovative,Remote Friendly,Beginner,Low,Statistics,Freelancing,Digital Marketer,Content Strategist,SEO Specialist
+"Graphic Design, Digital Marketing, Cybersecurity",Healthcare Tech,Innovative,Hybrid,Intermediate,High,Economics,Work Life Balance,Product Designer,Graphic Designer,UI UX Designer
+"Data Analysis, HTML CSS, Leadership",Design,Team Player,Hybrid,Beginner,Medium,Design,Job Security,Graphic Designer,Product Designer,UI UX Designer
+"Java, Machine Learning, Excel",Finance,Introvert,Remote Friendly,Intermediate,Medium,Mathematics,Leadership,AI Engineer,Data Analyst,Data Scientist
+"HTML CSS, Java, Statistics",Artificial Intelligence,Innovative,Remote Friendly,Advanced,High,Economics,Work Life Balance,Web Developer,Cloud Engineer,Software Engineer
+"Digital Marketing, Business Analysis, Data Analysis",Content Creation,Team Player,Team Work,Beginner,Medium,Computer Science,Innovation,Product Manager,Consultant,Business Analyst
+"Communication, Graphic Design, C++",Research,Introvert,Independent,Advanced,High,Business Studies,Research,Product Designer,Graphic Designer,UI UX Designer
+"Java, Leadership, Python",Business,Logical,Team Work,Intermediate,High,Design,Freelancing,Data Analyst,AI Engineer,Data Scientist
+"Problem Solving, Leadership, Python",Finance,Introvert,Independent,Advanced,Medium,Statistics,Work Life Balance,Data Scientist,AI Engineer,Data Analyst
+"SQL, Communication, Digital Marketing",Healthcare Tech,Logical,Remote Friendly,Advanced,Low,Statistics,Work Life Balance,SEO Specialist,Digital Marketer,Content Strategist
+"Statistics, Excel, Leadership",Artificial Intelligence,Leadership,Remote Friendly,Beginner,Medium,Physics,Freelancing,Digital Marketer,Content Strategist,SEO Specialist
+"Digital Marketing, Excel, Public Speaking",Design,Leadership,Team Work,Beginner,High,Business Studies,Innovation,Graphic Designer,UI UX Designer,Product Designer
+"Problem Solving, Public Speaking, SQL",Healthcare Tech,Innovative,Independent,Intermediate,High,Mathematics,Leadership,Data Scientist,Data Analyst,AI Engineer
+"Digital Marketing, Excel, Machine Learning",Networking,Logical,Remote Friendly,Advanced,Medium,Design,Research,AI Engineer,Data Scientist,Data Analyst
+"Data Analysis, UI/UX, Python",Marketing,Leadership,Independent,Intermediate,Low,Mathematics,Job Security,AI Engineer,Data Analyst,Data Scientist
+"Statistics, Machine Learning, Cloud Computing",Design,Extrovert,Independent,Beginner,Low,Mathematics,High Salary,Data Scientist,AI Engineer,Data Analyst
+"UI/UX, Statistics, Machine Learning",Data Science,Team Player,Team Work,Advanced,Low,Design,Innovation,AI Engineer,Data Analyst,Data Scientist
+"Cloud Computing, Public Speaking, Leadership",Creative Arts,Extrovert,Independent,Intermediate,Medium,Business Studies,Leadership,Business Analyst,Product Manager,Consultant
+"Digital Marketing, Graphic Design, Cybersecurity",Creative Arts,Introvert,Independent,Intermediate,Low,Business Studies,Job Security,Product Designer,UI UX Designer,Graphic Designer
+"Python, Digital Marketing, Communication",Marketing,Innovative,Independent,Beginner,Medium,Mathematics,Job Security,AI Engineer,Data Analyst,Data Scientist
+"Python, Digital Marketing, Graphic Design",Data Science,Creative,Independent,Advanced,Low,Computer Science,High Salary,AI Engineer,Data Analyst,Data Scientist
+"SQL, Cybersecurity, Leadership",Finance,Creative,Independent,Intermediate,Low,Physics,Creativity,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"Cybersecurity, Machine Learning, JavaScript",Finance,Extrovert,Hybrid,Intermediate,Medium,Statistics,Research,AI Engineer,Data Analyst,Data Scientist
+"Excel, SQL, JavaScript",Creative Arts,Extrovert,Independent,Advanced,Medium,Statistics,Innovation,Cloud Engineer,Web Developer,Software Engineer
+"Problem Solving, Java, Statistics",Artificial Intelligence,Team Player,Independent,Intermediate,Medium,Mathematics,Innovation,Web Developer,Cloud Engineer,Software Engineer
+"Excel, Machine Learning, Java",Networking,Analytical,Team Work,Intermediate,High,Economics,Freelancing,AI Engineer,Data Analyst,Data Scientist
+"Cloud Computing, Statistics, Data Analysis",Finance,Leadership,Hybrid,Advanced,Low,Economics,Creativity,Business Analyst,Product Manager,Consultant
+"Excel, Communication, Graphic Design",Business,Team Player,Independent,Advanced,Low,Physics,Job Security,Graphic Designer,UI UX Designer,Product Designer
+"Java, C++, Excel",Artificial Intelligence,Creative,Team Work,Advanced,Low,Physics,High Salary,Web Developer,Software Engineer,Cloud Engineer
+"Cloud Computing, Python, HTML CSS",Software Development,Introvert,Team Work,Beginner,Medium,Economics,Leadership,Data Scientist,Data Analyst,AI Engineer
+"Business Analysis, UI/UX, Cybersecurity",Software Development,Team Player,Hybrid,Beginner,High,Business Studies,Work Life Balance,UI UX Designer,Product Designer,Graphic Designer
+"Leadership, UI/UX, Python",Software Development,Innovative,Hybrid,Beginner,High,Economics,High Salary,Data Analyst,AI Engineer,Data Scientist
+"Digital Marketing, HTML CSS, Problem Solving",Business,Extrovert,Independent,Advanced,High,Computer Science,Job Security,Product Manager,Business Analyst,Consultant
+"Leadership, Data Analysis, Python",Research,Leadership,Independent,Intermediate,High,Statistics,Work Life Balance,Data Scientist,Data Analyst,AI Engineer
+"Cybersecurity, Digital Marketing, Java",Content Creation,Leadership,Hybrid,Beginner,Medium,Physics,Leadership,Cybersecurity Analyst,Cloud Engineer,Network Engineer
+"Cybersecurity, HTML CSS, Data Analysis",Networking,Extrovert,Remote Friendly,Beginner,Medium,Statistics,High Salary,Cybersecurity Analyst,Cloud Engineer,Network Engineer
+"Communication, Java, SQL",Creative Arts,Innovative,Team Work,Advanced,Medium,Physics,Job Security,Digital Marketer,SEO Specialist,Content Strategist
+"Python, Graphic Design, Public Speaking",Artificial Intelligence,Creative,Team Work,Beginner,High,Physics,Research,AI Engineer,Data Analyst,Data Scientist
+"Leadership, Graphic Design, Data Analysis",Creative Arts,Analytical,Team Work,Intermediate,High,Economics,High Salary,UI UX Designer,Graphic Designer,Product Designer
+"Data Analysis, C++, Communication",Business,Team Player,Remote Friendly,Beginner,High,Mathematics,Freelancing,Business Analyst,Consultant,Product Manager
+"Problem Solving, Python, C++",Marketing,Analytical,Team Work,Beginner,High,Statistics,Innovation,AI Engineer,Data Scientist,Data Analyst
+"Problem Solving, Cybersecurity, SQL",Healthcare Tech,Introvert,Hybrid,Advanced,High,Business Studies,Job Security,Cloud Engineer,Cybersecurity Analyst,Network Engineer
+"Machine Learning, Problem Solving, JavaScript",Artificial Intelligence,Introvert,Remote Friendly,Intermediate,Low,Computer Science,Work Life Balance,Data Scientist,AI Engineer,Data Analyst
+"Digital Marketing, Machine Learning, Cybersecurity",Business,Leadership,Remote Friendly,Intermediate,High,Physics,Freelancing,Data Analyst,Data Scientist,AI Engineer
+"Java, UI/UX, JavaScript",Networking,Analytical,Independent,Intermediate,Low,Statistics,Job Security,UI UX Designer,Graphic Designer,Product Designer
+"HTML CSS, Leadership, Java",Content Creation,Team Player,Team Work,Advanced,Low,Economics,Freelancing,Cloud Engineer,Web Developer,Software Engineer
+"Graphic Design, Cybersecurity, SQL",Marketing,Innovative,Independent,Advanced,High,Design,Leadership,Product Designer,UI UX Designer,Graphic Designer
+"HTML CSS, Problem Solving, Machine Learning",Research,Team Player,Hybrid,Beginner,High,Statistics,Research,Data Analyst,Data Scientist,AI Engineer
+"Problem Solving, Excel, SQL",Design,Logical,Independent,Intermediate,Low,Computer Science,Innovation,Product Designer,Graphic Designer,UI UX Designer
+"Leadership, Graphic Design, Business Analysis",Healthcare Tech,Introvert,Team Work,Beginner,High,Mathematics,Innovation,Product Designer,Graphic Designer,UI UX Designer
+"Public Speaking, Cybersecurity, SQL",Networking,Leadership,Hybrid,Intermediate,Low,Statistics,Leadership,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"JavaScript, Java, C++",Design,Leadership,Remote Friendly,Advanced,Low,Computer Science,Job Security,Graphic Designer,UI UX Designer,Product Designer
+"Problem Solving, Leadership, C++",Research,Creative,Hybrid,Intermediate,Medium,Physics,High Salary,Cloud Engineer,Software Engineer,Web Developer
+"Leadership, Public Speaking, SQL",Data Science,Team Player,Team Work,Beginner,Low,Physics,Innovation,Data Scientist,Data Analyst,AI Engineer
+"Communication, Business Analysis, Data Analysis",Finance,Logical,Team Work,Advanced,High,Computer Science,Leadership,Product Manager,Consultant,Business Analyst
+"Cybersecurity, Machine Learning, Graphic Design",Design,Creative,Hybrid,Intermediate,Low,Mathematics,Leadership,AI Engineer,Data Analyst,Data Scientist
+"Java, HTML CSS, Cybersecurity",Healthcare Tech,Extrovert,Team Work,Intermediate,Low,Statistics,Research,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"Business Analysis, SQL, HTML CSS",Networking,Extrovert,Hybrid,Intermediate,Low,Computer Science,Research,Consultant,Product Manager,Business Analyst
+"Public Speaking, Java, SQL",Healthcare Tech,Creative,Hybrid,Beginner,Low,Mathematics,Freelancing,Data Scientist,Data Analyst,AI Engineer
+"Machine Learning, Graphic Design, Statistics",Finance,Innovative,Independent,Advanced,Medium,Physics,Innovation,Data Analyst,Data Scientist,AI Engineer
+"JavaScript, Java, Graphic Design",Content Creation,Analytical,Team Work,Advanced,High,Economics,Innovation,Product Designer,Graphic Designer,UI UX Designer
+"Python, Statistics, JavaScript",Data Science,Logical,Remote Friendly,Intermediate,Low,Physics,Creativity,AI Engineer,Data Scientist,Data Analyst
+"UI/UX, Python, Business Analysis",Design,Analytical,Team Work,Advanced,Low,Computer Science,Freelancing,Data Scientist,AI Engineer,Data Analyst
+"JavaScript, Excel, C++",Creative Arts,Logical,Independent,Advanced,High,Physics,Creativity,Cloud Engineer,Web Developer,Software Engineer
+"Leadership, Problem Solving, Communication",Healthcare Tech,Creative,Team Work,Intermediate,Medium,Business Studies,Work Life Balance,Network Engineer,Cloud Engineer,Cybersecurity Analyst
+"C++, UI/UX, Cloud Computing",Networking,Team Player,Hybrid,Intermediate,Medium,Computer Science,Freelancing,Graphic Designer,UI UX Designer,Product Designer
+"Statistics, HTML CSS, Digital Marketing",Data Science,Leadership,Hybrid,Advanced,Medium,Design,Job Security,Data Scientist,Data Analyst,AI Engineer
+"Leadership, Java, HTML CSS",Networking,Innovative,Independent,Advanced,Low,Physics,Freelancing,Cloud Engineer,Network Engineer,Cybersecurity Analyst
+"UI/UX, Cloud Computing, Public Speaking",Marketing,Introvert,Team Work,Beginner,Low,Economics,Creativity,Graphic Designer,Product Designer,UI UX Designer
+"Public Speaking, SQL, JavaScript",Networking,Creative,Hybrid,Advanced,High,Mathematics,Creativity,Cloud Engineer,Network Engineer,Cybersecurity Analyst
+"Cybersecurity, Graphic Design, C++",Artificial Intelligence,Logical,Hybrid,Intermediate,Medium,Statistics,Work Life Balance,Product Designer,UI UX Designer,Graphic Designer
+"Leadership, Graphic Design, Excel",Networking,Extrovert,Remote Friendly,Intermediate,Medium,Physics,Leadership,UI UX Designer,Product Designer,Graphic Designer
+"Java, Communication, Cloud Computing",Content Creation,Team Player,Hybrid,Intermediate,Medium,Economics,High Salary,Product Designer,UI UX Designer,Graphic Designer
+"Public Speaking, Python, Digital Marketing",Design,Introvert,Team Work,Intermediate,Medium,Economics,High Salary,Data Scientist,Data Analyst,AI Engineer
+"Excel, Statistics, Python",Finance,Logical,Independent,Intermediate,Low,Computer Science,Leadership,Data Analyst,AI Engineer,Data Scientist
+"Leadership, Business Analysis, UI/UX",Software Development,Team Player,Remote Friendly,Intermediate,Medium,Economics,High Salary,UI UX Designer,Product Designer,Graphic Designer
+"Machine Learning, C++, Graphic Design",Artificial Intelligence,Creative,Hybrid,Advanced,Low,Design,Work Life Balance,Data Analyst,AI Engineer,Data Scientist
+"Leadership, Data Analysis, Python",Business,Creative,Team Work,Beginner,High,Statistics,High Salary,Data Analyst,Data Scientist,AI Engineer
+"Graphic Design, Communication, Leadership",Networking,Extrovert,Team Work,Intermediate,Low,Statistics,Work Life Balance,Graphic Designer,Product Designer,UI UX Designer
+"Communication, Data Analysis, HTML CSS",Networking,Analytical,Team Work,Beginner,High,Design,Freelancing,Cloud Engineer,Cybersecurity Analyst,Network Engineer
+"Public Speaking, Excel, Communication",Software Development,Team Player,Hybrid,Advanced,High,Design,High Salary,Data Scientist,Data Analyst,AI Engineer
+"Digital Marketing, Cybersecurity, Python",Creative Arts,Logical,Team Work,Advanced,Low,Design,Leadership,Data Scientist,AI Engineer,Data Analyst
+"Public Speaking, Communication, Machine Learning",Networking,Creative,Team Work,Advanced,Medium,Physics,Job Security,Data Analyst,Data Scientist,AI Engineer
+"Data Analysis, Public Speaking, C++",Research,Creative,Independent,Intermediate,Medium,Physics,Leadership,Graphic Designer,Product Designer,UI UX Designer
+"Business Analysis, Public Speaking, HTML CSS",Research,Innovative,Independent,Beginner,Medium,Mathematics,Creativity,Business Analyst,Consultant,Product Manager
+"Machine Learning, Data Analysis, Problem Solving",Networking,Introvert,Team Work,Beginner,Low,Mathematics,Research,Data Scientist,AI Engineer,Data Analyst
+"Cybersecurity, C++, HTML CSS",Creative Arts,Team Player,Team Work,Intermediate,Medium,Design,Research,Cybersecurity Analyst,Network Engineer,Cloud Engineer
+"UI/UX, Cloud Computing, Digital Marketing",Design,Logical,Independent,Intermediate,Medium,Business Studies,Innovation,UI UX Designer,Graphic Designer,Product Designer
+"SQL, Cloud Computing, Leadership",Creative Arts,Logical,Team Work,Advanced,Low,Statistics,Work Life Balance,UI UX Designer,Graphic Designer,Product Designer
+"Machine Learning, Graphic Design, HTML CSS",Research,Analytical,Hybrid,Advanced,High,Statistics,Job Security,Data Analyst,Data Scientist,AI Engineer
+"Data Analysis, Problem Solving, Java",Healthcare Tech,Extrovert,Remote Friendly,Beginner,Low,Business Studies,Research,Graphic Designer,UI UX Designer,Product Designer
+"Python, Machine Learning, Excel",Data Science,Creative,Remote Friendly,Intermediate,High,Mathematics,Job Security,AI Engineer,Data Analyst,Data Scientist
+"Cybersecurity, JavaScript, Digital Marketing",Business,Analytical,Team Work,Intermediate,Medium,Physics,Work Life Balance,Consultant,Business Analyst,Product Manager
+"Data Analysis, Digital Marketing, Public Speaking",Data Science,Innovative,Remote Friendly,Beginner,Low,Mathematics,Job Security,Data Analyst,AI Engineer,Data Scientist
+"JavaScript, Cloud Computing, SQL",Research,Leadership,Hybrid,Advanced,Low,Business Studies,Freelancing,Software Engineer,Cloud Engineer,Web Developer
+"Public Speaking, SQL, Java",Business,Analytical,Remote Friendly,Intermediate,Low,Business Studies,Creativity,Business Analyst,Product Manager,Consultant
+"C++, UI/UX, Graphic Design",Healthcare Tech,Innovative,Hybrid,Intermediate,Medium,Economics,Leadership,Graphic Designer,Product Designer,UI UX Designer
+"Communication, Statistics, Business Analysis",Software Development,Logical,Hybrid,Intermediate,High,Mathematics,Work Life Balance,Product Manager,Business Analyst,Consultant
+"Cloud Computing, C++, Cybersecurity",Business,Team Player,Remote Friendly,Beginner,Low,Design,Work Life Balance,Consultant,Business Analyst,Product Manager
+"UI/UX, SQL, Excel",Finance,Analytical,Remote Friendly,Advanced,High,Statistics,Creativity,Product Designer,UI UX Designer,Graphic Designer
+"UI/UX, Excel, Statistics",Networking,Leadership,Remote Friendly,Beginner,Medium,Statistics,High Salary,Graphic Designer,Product Designer,UI UX Designer
+"Machine Learning, JavaScript, Python",Business,Innovative,Remote Friendly,Advanced,Medium,Mathematics,Creativity,AI Engineer,Data Scientist,Data Analyst
